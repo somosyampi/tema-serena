@@ -26,6 +26,12 @@ export default function Announcement({ settings, store, model }: Props) {
           </li>
         ))}
       </ul>
+      {messages.length > 1 && (
+        <label className="announcement-pause">
+          <input type="checkbox" />
+          <span className="sr-only">Pausar os avisos</span>
+        </label>
+      )}
     </div>
   )
 }
