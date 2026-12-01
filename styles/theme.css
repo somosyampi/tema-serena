@@ -718,6 +718,18 @@ a.art:hover img {
     overflow: hidden;
     clip-path: inset(50%);
   }
+
+  .announcement li:not(:first-child):focus-within {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+
+  .announcement ul:has(li:not(:first-child):focus-within) li:first-child {
+    visibility: hidden;
+  }
 }
 
 .site {
