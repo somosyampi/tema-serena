@@ -33,7 +33,7 @@
     "footer_style": "centered",
     "gallery_style": "below",
     "filters_style": "drawer",
-    "cart_layout": "dropdown",
+    "cart_layout": "modal",
     "header_style": "centered",
     "header_sticky": true,
     "header_transparent": false,

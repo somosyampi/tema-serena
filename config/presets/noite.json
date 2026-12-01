@@ -29,7 +29,7 @@
     "footer_style": "compact",
     "gallery_style": "side",
     "filters_style": "drawer",
-    "cart_layout": "drawer",
+    "cart_layout": "dropdown",
     "header_style": "minimal",
     "header_sticky": true,
     "header_transparent": true,

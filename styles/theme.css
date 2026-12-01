@@ -4727,6 +4727,40 @@ button.gallery-main:enabled {
   }
 }
 
+.drawer[data-variant='modal'] {
+  inset: 0;
+  width: min(calc(100vw - 32px), 560px);
+  height: fit-content;
+  margin: auto;
+  border-radius: 28px;
+  box-shadow: 0 40px 100px -40px rgb(0 0 0 / 0.5);
+  transition:
+    opacity 0.35s var(--ease),
+    scale 0.35s var(--ease),
+    display 0.35s allow-discrete,
+    overlay 0.35s allow-discrete;
+}
+
+.drawer[data-variant='modal']:not([open]) {
+  opacity: 0;
+  scale: 0.96;
+  translate: none;
+}
+
+@starting-style {
+  .drawer[data-variant='modal'][open] {
+    opacity: 0;
+    scale: 0.96;
+    translate: none;
+  }
+}
+
+.drawer[data-variant='modal'] .drawer-panel {
+  height: auto;
+  max-height: min(720px, calc(100dvh - 48px));
+  padding-inline: clamp(20px, 5vw, 36px);
+}
+
 .cookie-notice {
   position: fixed;
   right: 16px;

@@ -722,11 +722,14 @@
     "type": "select",
     "label": "Carrinho",
     "group": "Estilos",
-    "display": "buttons",
     "options": [
       {
         "value": "drawer",
         "label": "Lateral"
+      },
+      {
+        "value": "modal",
+        "label": "Janela no centro"
       },
       {
         "value": "dropdown",
@@ -734,7 +737,8 @@
       }
     ],
     "default": "drawer",
-    "help": "Lateral abre de lado, melhor no celular; flutuante desce do ícone da sacola."
+    "display": "buttons",
+    "help": "Lateral abre de lado, melhor no celular; a janela abre no meio da tela; flutuante desce do ícone da sacola."
   },
   {
     "id": "footer_style",
