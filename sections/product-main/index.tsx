@@ -1,4 +1,3 @@
-import { Accordion } from '@yampi/store-components/accordion'
 import { Crumbs } from '@yampi/store-components/crumbs'
 import { JsonLd } from '@yampi/store-components/json-ld'
 import { KitOffer } from '@yampi/store-components/kit'
@@ -18,6 +17,26 @@ export default function ProductMain({ settings, store, model }: Props) {
   if (model.page !== 'product') return null
   const { product, siteUrl } = model
   const highlights = (settings.highlights as Settings[]).filter((item) => item.text)
+  const tabs = model.settings.product_info === 'tabs'
+  const info = [
+    product.description && { title: settings.description_title || 'Descrição', open: settings.description_open, body: <Prose html={product.description} /> },
+    settings.show_specifications && product.specifications && { title: settings.specifications_title || 'Detalhes', body: <Prose html={product.specifications} /> },
+    settings.show_shipping && {
+      title: 'Entrega e trocas',
+      body: (
+        <div className="prose">
+          <p>O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP.</p>
+          <ul>
+            {store.pages.map((page) => (
+              <li key={page.slug}>
+                <a href={`/atendimento/${page.slug}`}>{page.name}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ),
+    },
+  ].filter((item) => !!item)
 
   return (
     <div className="s s-product" data-gallery={model.settings.gallery_style as string}>
@@ -70,29 +89,17 @@ export default function ProductMain({ settings, store, model }: Props) {
         )}
         {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={KIT_LABELS} />)}
         {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
-        {product.description && (
-          <Accordion title={settings.description_title || 'Descrição'} open={settings.description_open}>
-            <Prose html={product.description} />
-          </Accordion>
-        )}
-        {settings.show_specifications && product.specifications && (
-          <Accordion title={settings.specifications_title || 'Detalhes'}>
-            <Prose html={product.specifications} />
-          </Accordion>
-        )}
-        {settings.show_shipping && (
-          <Accordion title="Entrega e trocas">
-            <div className="prose">
-              <p>O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP.</p>
-              <ul>
-                {store.pages.map((page) => (
-                  <li key={page.slug}>
-                    <a href={`/atendimento/${page.slug}`}>{page.name}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Accordion>
+        {info.length > 0 && (
+          <div className="product-more" data-info={tabs ? 'tabs' : undefined}>
+            {info.map((item, index) => (
+              <details key={index} className="accordion" name={tabs ? 'info' : undefined} open={tabs ? index === 0 : item.open}>
+                <summary>
+                  <h2>{item.title}</h2>
+                </summary>
+                {item.body}
+              </details>
+            ))}
+          </div>
         )}
       </ProductView>
     </div>

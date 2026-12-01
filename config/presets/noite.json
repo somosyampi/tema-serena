@@ -27,12 +27,13 @@
     "texture": 80,
     "logo_filter": "brightness(0) invert(1)",
     "footer_style": "compact",
-    "gallery_style": "side",
+    "gallery_style": "dots",
     "filters_style": "drawer",
     "cart_layout": "dropdown",
     "header_style": "minimal",
     "header_sticky": true,
     "header_transparent": true,
-    "mobile_menu": "drawer"
+    "mobile_menu": "drawer",
+    "product_info": "accordion"
   }
 }

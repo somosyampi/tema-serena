@@ -3533,6 +3533,52 @@ button.gallery-main:enabled {
   object-fit: contain;
 }
 
+.s-product[data-gallery='dots'] .gallery {
+  position: relative;
+}
+
+.s-product[data-gallery='dots'] .gallery-thumbs {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  gap: 0;
+  max-width: calc(100% - 140px);
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--paper) 82%, transparent);
+  translate: -50% 0;
+}
+
+.s-product[data-gallery='dots'] .gallery-thumbs button {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: none;
+  box-shadow: none;
+}
+
+.s-product[data-gallery='dots'] .gallery-thumbs button::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--ink) 30%, transparent);
+  content: '';
+  transition:
+    width 0.3s var(--ease),
+    background-color 0.3s;
+}
+
+.s-product[data-gallery='dots'] .gallery-thumbs button[aria-current='true']::before {
+  width: 18px;
+  background: var(--ink);
+}
+
+.s-product[data-gallery='dots'] .gallery-thumbs img {
+  display: none;
+}
+
 .zoom {
   width: 100%;
   max-width: none;
@@ -3982,6 +4028,58 @@ button.gallery-main:enabled {
 .accordion .prose {
   padding-bottom: 24px;
   color: color-mix(in oklab, var(--ink) 82%, var(--paper));
+}
+
+/* Abas com <details name>: sem ::details-content, ficam no acordeão, um aberto por vez. */
+@supports selector(::details-content) {
+  .product-more[data-info='tabs'] {
+    display: grid;
+    grid-template-columns: repeat(3, auto) 1fr;
+    column-gap: 26px;
+    margin-top: 16px;
+  }
+
+  .product-more[data-info='tabs']::before {
+    grid-area: 2 / 1 / 3 / -1;
+    align-self: start;
+    height: 1px;
+    background: var(--line);
+    content: '';
+  }
+
+  .product-more[data-info='tabs'] > details {
+    display: contents;
+  }
+
+  .product-more[data-info='tabs'] summary {
+    grid-row: 1;
+    margin-bottom: -1px;
+    padding: 16px 0 12px;
+    border-bottom: 2px solid transparent;
+    color: var(--muted);
+    transition:
+      color 0.3s,
+      border-color 0.3s;
+  }
+
+  .product-more[data-info='tabs'] summary:hover,
+  .product-more[data-info='tabs'] [open] > summary {
+    color: var(--ink);
+  }
+
+  .product-more[data-info='tabs'] [open] > summary {
+    border-color: var(--ink);
+    pointer-events: none;
+  }
+
+  .product-more[data-info='tabs'] summary::after {
+    content: none;
+  }
+
+  .product-more[data-info='tabs'] > details::details-content {
+    grid-area: 2 / 1 / 3 / -1;
+    padding-top: 20px;
+  }
 }
 
 .kit {

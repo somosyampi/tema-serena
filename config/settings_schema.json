@@ -798,10 +798,32 @@
       {
         "value": "below",
         "label": "Miniaturas abaixo"
+      },
+      {
+        "value": "dots",
+        "label": "Pontos sobre a foto"
       }
     ],
-    "default": "side",
-    "display": "buttons"
+    "default": "side"
+  },
+  {
+    "id": "product_info",
+    "type": "select",
+    "label": "Informações do produto",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "accordion",
+        "label": "Em acordeão"
+      },
+      {
+        "value": "tabs",
+        "label": "Em abas"
+      }
+    ],
+    "default": "accordion",
+    "display": "buttons",
+    "help": "Descrição, detalhes e entrega, abaixo do botão de compra."
   },
   {
     "id": "filters_style",

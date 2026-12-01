@@ -31,6 +31,7 @@
     "header_style": "classic",
     "header_sticky": true,
     "header_transparent": false,
-    "mobile_menu": "drawer"
+    "mobile_menu": "drawer",
+    "product_info": "accordion"
   }
 }
