@@ -134,8 +134,7 @@ button {
   outline-offset: -2px;
 }
 
-.sr-only,
-.tabs > section > h2 {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -165,7 +164,6 @@ button {
 .options legend,
 .customizations summary,
 .customizations legend,
-.tabs > label,
 .footer h2,
 .tiers-title,
 .filter summary,
@@ -3997,48 +3995,8 @@ button.gallery-main:enabled {
   margin-top: 14px;
 }
 
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.tabs > input {
-  position: absolute;
-  opacity: 0;
-}
-
-.tabs > label {
-  padding: 12px 22px;
-  border-radius: 999px;
-  box-shadow: inset 0 0 0 1px var(--line);
-  cursor: pointer;
-}
-
-.tabs > label span {
-  margin-left: 4px;
-  opacity: 0.7;
-}
-
-.tabs > input:checked + label {
-  background: var(--ink);
-  color: var(--paper);
-  box-shadow: none;
-}
-
-.tabs > input:focus-visible + label {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.tabs > section {
-  flex: 0 0 100%;
-  padding-top: clamp(28px, 4vw, 48px);
-}
-
-.tab-reviews:not(:checked) ~ .reviews,
-.tab-questions:not(:checked) ~ .questions {
-  display: none;
+.s-feedback > .reviews + .questions {
+  margin-top: clamp(56px, 7vw, 96px);
 }
 
 .reviews-summary {
