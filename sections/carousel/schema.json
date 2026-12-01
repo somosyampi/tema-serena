@@ -1,0 +1,150 @@
+{
+  "name": "Carrossel de imagens",
+  "icon": "images",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Inspire-se",
+      "group": "Conteúdo",
+      "help": "Cada linha é uma linha do título; *assim* destaca uma palavra."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagens",
+      "max": 12
+    },
+    {
+      "id": "per_view",
+      "type": "number",
+      "label": "Imagens por vez no computador",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3,
+      "group": "Layout"
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        },
+        {
+          "value": "square",
+          "label": "Quadrado"
+        },
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        },
+        {
+          "value": "natural",
+          "label": "Original"
+        }
+      ],
+      "default": "portrait",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "captions",
+      "type": "boolean",
+      "label": "Legendas",
+      "default": false,
+      "group": "Layout",
+      "help": "O nome do banner aparece abaixo da imagem."
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "default",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    }
+  ]
+}

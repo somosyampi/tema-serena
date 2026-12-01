@@ -8,31 +8,129 @@
   "static": true,
   "settings": [
     {
+      "id": "logo_position",
+      "type": "select",
+      "label": "Logo",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "menu_style",
+      "type": "select",
+      "label": "Menu no computador",
+      "options": [
+        {
+          "value": "inline",
+          "label": "Links no topo"
+        },
+        {
+          "value": "drawer",
+          "label": "Menu lateral"
+        }
+      ],
+      "default": "inline",
+      "display": "buttons",
+      "group": "Layout",
+      "help": "No celular, o menu abre sempre na lateral."
+    },
+    {
+      "id": "sticky",
+      "type": "boolean",
+      "label": "Fixo ao rolar a página",
+      "default": true,
+      "group": "Layout"
+    },
+    {
+      "id": "border",
+      "type": "boolean",
+      "label": "Linha abaixo do cabeçalho",
+      "default": false,
+      "group": "Layout"
+    },
+    {
       "id": "promotions",
       "type": "boolean",
       "label": "Promoções no menu",
-      "default": true
+      "default": true,
+      "group": "Menu"
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Links extras",
+      "group": "Menu",
+      "max": 6,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "help": "Depois das categorias, como Sobre nós ou Blog."
+    },
+    {
+      "id": "search",
+      "type": "boolean",
+      "label": "Busca",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_style",
+      "type": "select",
+      "label": "Formato",
+      "options": [
+        {
+          "value": "field",
+          "label": "Campo aberto"
+        },
+        {
+          "value": "icon",
+          "label": "Só o ícone"
+        }
+      ],
+      "default": "field",
+      "display": "buttons",
+      "group": "Busca",
+      "help": "No celular, a busca abre num painel."
     },
     {
       "id": "search_placeholder",
       "type": "text",
       "label": "Texto do campo",
-      "group": "Busca",
-      "default": "Buscar"
+      "default": "O que você procura?",
+      "group": "Busca"
     },
     {
       "id": "search_complete",
       "type": "boolean",
       "label": "Sugestões enquanto digita",
-      "group": "Busca",
-      "default": true
+      "default": true,
+      "group": "Busca"
     },
     {
       "id": "search_popular",
       "type": "boolean",
       "label": "Mais buscados ao clicar no campo",
-      "group": "Busca",
-      "default": true
+      "default": true,
+      "group": "Busca"
     }
   ]
 }

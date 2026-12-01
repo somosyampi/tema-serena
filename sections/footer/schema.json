@@ -8,68 +8,239 @@
   "static": true,
   "settings": [
     {
+      "id": "icon",
+      "type": "select",
+      "label": "Símbolo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum",
+          "image": "/icons/nenhum.svg"
+        },
+        {
+          "value": "folha",
+          "label": "Folha / Natural",
+          "image": "/icons/folha.svg"
+        },
+        {
+          "value": "gota",
+          "label": "Gota / Hidratação",
+          "image": "/icons/gota.svg"
+        },
+        {
+          "value": "lua",
+          "label": "Lua / Sono",
+          "image": "/icons/lua.svg"
+        },
+        {
+          "value": "sol",
+          "label": "Sol / Energia",
+          "image": "/icons/sol.svg"
+        },
+        {
+          "value": "broto",
+          "label": "Broto / Crescimento",
+          "image": "/icons/broto.svg"
+        },
+        {
+          "value": "lotus",
+          "label": "Lótus / Equilíbrio",
+          "image": "/icons/lotus.svg"
+        },
+        {
+          "value": "onda",
+          "label": "Onda / Calma",
+          "image": "/icons/onda.svg"
+        },
+        {
+          "value": "montanha",
+          "label": "Montanha / Foco",
+          "image": "/icons/montanha.svg"
+        },
+        {
+          "value": "chama",
+          "label": "Chama / Aromas",
+          "image": "/icons/chama.svg"
+        },
+        {
+          "value": "xicara",
+          "label": "Xícara / Chás",
+          "image": "/icons/xicara.svg"
+        },
+        {
+          "value": "respiro",
+          "label": "Vento / Respiração",
+          "image": "/icons/respiro.svg"
+        },
+        {
+          "value": "brilho",
+          "label": "Brilho / Autocuidado",
+          "image": "/icons/brilho.svg"
+        },
+        {
+          "value": "coracao",
+          "label": "Coração / Cuidado",
+          "image": "/icons/coracao.svg"
+        },
+        {
+          "value": "entrega",
+          "label": "Frete / Entrega",
+          "image": "/icons/entrega.svg"
+        },
+        {
+          "value": "cartao",
+          "label": "Cartão / Parcelas",
+          "image": "/icons/cartao.svg"
+        },
+        {
+          "value": "pix",
+          "label": "Pix / Desconto",
+          "image": "/icons/pix.svg"
+        },
+        {
+          "value": "cadeado",
+          "label": "Segurança",
+          "image": "/icons/cadeado.svg"
+        },
+        {
+          "value": "troca",
+          "label": "Troca / Devolução",
+          "image": "/icons/troca.svg"
+        },
+        {
+          "value": "presente",
+          "label": "Presente / Brinde",
+          "image": "/icons/presente.svg"
+        },
+        {
+          "value": "conversa",
+          "label": "Atendimento",
+          "image": "/icons/conversa.svg"
+        },
+        {
+          "value": "relogio",
+          "label": "Prazo / Tempo",
+          "image": "/icons/relogio.svg"
+        }
+      ],
+      "default": "lotus",
+      "display": "images",
+      "group": "Marca"
+    },
+    {
+      "id": "tagline",
+      "type": "textarea",
+      "label": "Frase",
+      "default": "Cuide de você,\n*com calma*.",
+      "group": "Marca",
+      "help": "Cada linha é uma linha da frase; *assim* destaca uma palavra."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Sobre a loja",
+      "default": "",
+      "group": "Marca",
+      "help": "Vazio, vale a descrição da loja."
+    },
+    {
+      "id": "categories",
+      "type": "boolean",
+      "label": "Categorias",
+      "default": true,
+      "group": "Colunas"
+    },
+    {
+      "id": "categories_title",
+      "type": "text",
+      "label": "Título das categorias",
+      "default": "Categorias",
+      "group": "Colunas"
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento",
+      "default": true,
+      "group": "Colunas"
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "default": "Atendimento",
+      "group": "Colunas"
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "default": true,
+      "group": "Colunas"
+    },
+    {
       "id": "whatsapp",
       "type": "boolean",
       "label": "WhatsApp",
+      "default": true,
       "group": "Contato",
-      "help": "Os contatos e as redes vêm dos dados da loja.",
-      "default": true
+      "help": "Os contatos e as redes vêm dos dados da loja."
     },
     {
       "id": "phone",
       "type": "boolean",
       "label": "Telefone",
-      "group": "Contato",
-      "default": false
+      "default": false,
+      "group": "Contato"
     },
     {
       "id": "email",
       "type": "boolean",
       "label": "E-mail",
-      "group": "Contato",
-      "default": false
-    },
-    {
-      "id": "facebook",
-      "type": "boolean",
-      "label": "Facebook",
-      "group": "Redes sociais",
-      "default": true
+      "default": true,
+      "group": "Contato"
     },
     {
       "id": "instagram",
       "type": "boolean",
       "label": "Instagram",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "youtube",
-      "type": "boolean",
-      "label": "YouTube",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "pinterest",
-      "type": "boolean",
-      "label": "Pinterest",
-      "group": "Redes sociais",
-      "default": true
+      "default": true,
+      "group": "Redes sociais"
     },
     {
       "id": "tiktok",
       "type": "boolean",
       "label": "TikTok",
-      "group": "Redes sociais",
-      "default": true
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "default": true,
+      "group": "Redes sociais"
     },
     {
       "id": "twitter",
       "type": "boolean",
       "label": "X (Twitter)",
-      "group": "Redes sociais",
-      "default": true
+      "default": true,
+      "group": "Redes sociais"
     }
   ]
 }

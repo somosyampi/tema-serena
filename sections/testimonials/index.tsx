@@ -1,37 +1,66 @@
 import { Rating } from '@yampi/store-components/rating'
-import type { ReviewValue } from '@yampi/storefront-core/model'
+import type { ImageValue, ReviewValue } from '@yampi/storefront-core/model'
 import type { CSSProperties } from 'react'
-import type { Props } from '../../src/shared'
-import Link from '../../src/shims/link'
+import { Head, Hint, Section, type Props, type Settings } from '../../src/shared'
+import Image from '../../src/shims/image'
 
-const EXAMPLES: ReviewValue[] = [1, 2, 3].map((id) => ({
-  id: -id,
-  rating: 5,
-  name: 'Nome do cliente',
-  message: 'O depoimento de quem comprou aparece aqui, com a nota que deu ao produto.',
-  created_at: { date: '' },
-  product: null,
-}))
+type Quote = { photo: ImageValue | null; text: string; name: string; detail?: string | null; rating: number; href?: string }
 
-export default function Testimonials({ settings, preview }: Props) {
-  const reviews: ReviewValue[] = settings.reviews.length || !preview ? settings.reviews : EXAMPLES
-  const { title, visible = 4 } = settings
-  if (!reviews.length) return null
+const EXAMPLES: Quote[] = [1, 2, 3].map(() => ({ photo: null, text: 'O depoimento de quem já comprou aparece aqui, com a foto, o nome e a nota que deu.', name: 'Nome da cliente', detail: 'Produto favorito', rating: 5 }))
+
+const initials = (name: string) =>
+  name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0].toUpperCase())
+    .join('')
+
+export default function Testimonials({ settings, store, preview }: Props) {
+  const written: Quote[] = (settings.items as Settings[]).filter((item) => item.quote && item.name).map((item) => ({ photo: item.photo, text: item.quote, name: item.name, detail: item.detail, rating: Number(item.rating) }))
+  const reviews: Quote[] = (settings.reviews as ReviewValue[]).map((review) => ({
+    photo: null,
+    text: review.message,
+    name: review.name,
+    detail: review.product?.name,
+    rating: review.rating,
+    href: review.product ? `/${review.product.slug}/p` : undefined,
+  }))
+  const given = [...written, ...reviews]
+  const quotes = given.length || !preview ? given : EXAMPLES
+  if (!quotes.length) return null
+  const large = settings.photo_style === 'large'
 
   return (
-    <section className="testimonials" style={{ '--visible': visible } as CSSProperties}>
-      {title && <h2>{title}</h2>}
-      <ul>
-        {reviews.map((review, index) => (
-          <li key={index} className="testimonial">
-            <Rating value={review.rating} />
-            <blockquote>{review.message}</blockquote>
-            <p className="byline">
-              <strong>{review.name}</strong> {review.product && <Link href={`/produto/${review.product.slug}`}>{review.product.name}</Link>}
+    <Section settings={settings} name="testimonials" data-photos={large ? 'large' : undefined}>
+      <Head settings={settings} storeUrl={store.base_url} />
+      <ul className="quotes" style={{ '--visible': settings.visible } as CSSProperties}>
+        {quotes.map((quote, index) => (
+          <li key={index} className="quote">
+            {large && quote.photo && (
+              <span className="quote-photo">
+                <Image src={quote.photo.url} alt={quote.photo.alt || ''} fill sizes="(min-width: 990px) 30vw, 80vw" />
+              </span>
+            )}
+            {quote.rating > 0 && <Rating value={quote.rating} />}
+            <blockquote>
+              <p>{quote.text}</p>
+            </blockquote>
+            <p className="quote-by">
+              {!(large && quote.photo) && (
+                <span className="avatar" aria-hidden="true">
+                  {quote.photo ? <Image src={quote.photo.url} alt="" width={56} height={56} /> : initials(quote.name)}
+                </span>
+              )}
+              <span>
+                <strong>{quote.name}</strong>
+                {quote.detail && (quote.href ? <a href={quote.href}>{quote.detail}</a> : <span>{quote.detail}</span>)}
+              </span>
             </p>
           </li>
         ))}
       </ul>
-    </section>
+      {!given.length && <Hint>Escreva os depoimentos ou escolha avaliações da loja. Sem eles, a seção não aparece na loja.</Hint>}
+    </Section>
   )
 }

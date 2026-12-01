@@ -5,16 +5,43 @@
       "type": "hero"
     },
     {
-      "id": "shelf",
-      "type": "shelf"
+      "id": "intencoes",
+      "type": "intentions"
     },
     {
-      "id": "story",
-      "type": "story"
+      "id": "mais-amados",
+      "type": "shelf",
+      "settings": {
+        "eyebrow": "Favoritos da casa",
+        "title": "Os mais *amados*"
+      }
     },
     {
-      "id": "perks",
-      "type": "perks"
+      "id": "ritual",
+      "type": "rituals"
+    },
+    {
+      "id": "manifesto",
+      "type": "manifesto"
+    },
+    {
+      "id": "kit",
+      "type": "kit"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks",
+      "settings": {
+        "tone": "surface"
+      }
+    },
+    {
+      "id": "perguntas",
+      "type": "faq"
     }
   ]
 }

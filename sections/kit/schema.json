@@ -1,0 +1,150 @@
+{
+  "name": "Kit ou assinatura",
+  "icon": "gift",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "product",
+      "type": "product",
+      "label": "Produto do kit",
+      "help": "O preço e o link vêm dele. Sem produto, a seção só aparece no editor."
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagem",
+      "max": 1,
+      "help": "Vazio, vale a foto do produto."
+    },
+    {
+      "id": "badge",
+      "type": "text",
+      "label": "Selo",
+      "default": "Assinatura",
+      "help": "O selo redondo sobre a imagem. Vazio, não aparece."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Receba todo mês",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Seu ritual,\n*todo mês* na sua casa",
+      "group": "Conteúdo",
+      "help": "Cada linha é uma linha do título; *assim* destaca uma palavra."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Uma seleção de chás, óleos e pequenos mimos para o seu autocuidado, escolhida a cada estação.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "textarea",
+      "label": "O que vem no kit",
+      "default": "Chá calmante de camomila\nÓleo essencial de lavanda\nVela de cera vegetal\nGuia com os rituais da estação",
+      "group": "Conteúdo",
+      "help": "Um item por linha."
+    },
+    {
+      "id": "price_note",
+      "type": "text",
+      "label": "Nota do preço",
+      "default": "por mês, cancele quando quiser",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão: texto",
+      "default": "Quero receber",
+      "group": "Conteúdo",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à direita",
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "surface",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    }
+  ]
+}

@@ -1,108 +1,143 @@
 [
   {
-    "id": "paper",
+    "id": "color_background",
     "type": "color",
     "label": "Fundo",
     "group": "Cores",
-    "default": "#fff",
-    "css": "--paper"
+    "default": "#f4f1ea",
+    "css": "--c-bg"
   },
   {
-    "id": "stone",
+    "id": "color_surface",
     "type": "color",
-    "label": "Fundo secundário",
+    "label": "Superfície",
     "group": "Cores",
-    "default": "#f4f1ec",
-    "css": "--stone"
+    "default": "#e9e4d8",
+    "css": "--c-surface",
+    "help": "Cards, painéis e seções em destaque suave."
   },
   {
-    "id": "ink",
+    "id": "color_text",
     "type": "color",
     "label": "Texto",
     "group": "Cores",
-    "default": "#171614",
-    "css": "--ink"
+    "default": "#28322a",
+    "css": "--c-text"
   },
   {
-    "id": "muted",
+    "id": "color_muted",
     "type": "color",
     "label": "Texto secundário",
     "group": "Cores",
-    "default": "#625d56",
-    "css": "--muted"
+    "default": "#5b6459",
+    "css": "--c-muted"
   },
   {
-    "id": "line",
+    "id": "color_accent",
     "type": "color",
-    "label": "Linhas e bordas",
+    "label": "Destaque",
     "group": "Cores",
-    "default": "#e4dfd7",
-    "css": "--line"
+    "default": "#56704f",
+    "css": "--c-accent",
+    "help": "Botões, links e detalhes."
   },
   {
-    "id": "sale",
+    "id": "color_on_accent",
     "type": "color",
-    "label": "Preço promocional",
+    "label": "Texto sobre o destaque",
     "group": "Cores",
-    "default": "#8c2f1f",
-    "css": "--sale"
+    "default": "#ffffff",
+    "css": "--c-on-accent"
   },
   {
-    "id": "save",
+    "id": "color_border",
     "type": "color",
-    "label": "Economia e cashback",
+    "label": "Bordas e linhas",
     "group": "Cores",
-    "default": "#3b6644",
-    "css": "--save"
+    "default": "#d8d1c2",
+    "css": "--c-border"
   },
   {
-    "id": "logo_width",
-    "type": "number",
-    "label": "Largura do logo (px)",
-    "group": "Logo",
-    "min": 80,
-    "max": 280,
-    "step": 4,
-    "default": 156,
-    "css": "--logo-width"
+    "id": "color_sale",
+    "type": "color",
+    "label": "Selo de promoção",
+    "group": "Cores",
+    "default": "#a4573d",
+    "css": "--c-sale"
   },
   {
-    "id": "logo_filter",
-    "type": "select",
-    "label": "Cor do logo",
-    "group": "Logo",
-    "options": [
-      {
-        "value": "none",
-        "label": "Original"
-      },
-      {
-        "value": "brightness(0) invert(1)",
-        "label": "Branco"
-      },
-      {
-        "value": "brightness(0)",
-        "label": "Preto"
-      }
-    ],
-    "default": "none",
-    "css": "--logo-filter",
-    "display": "buttons",
-    "help": "Branco ou preto deixam o logo legível sobre um fundo escuro ou claro."
+    "id": "color_on_sale",
+    "type": "color",
+    "label": "Texto do selo de promoção",
+    "group": "Cores",
+    "default": "#ffffff",
+    "css": "--c-on-sale"
   },
   {
-    "id": "font_display",
+    "id": "color_announcement_bg",
+    "type": "color",
+    "label": "Barra de aviso: fundo",
+    "group": "Cabeçalho e rodapé",
+    "default": "#2f3d31",
+    "css": "--c-announcement-bg"
+  },
+  {
+    "id": "color_announcement_text",
+    "type": "color",
+    "label": "Barra de aviso: texto",
+    "group": "Cabeçalho e rodapé",
+    "default": "#eee9de",
+    "css": "--c-announcement-text"
+  },
+  {
+    "id": "color_header_bg",
+    "type": "color",
+    "label": "Cabeçalho: fundo",
+    "group": "Cabeçalho e rodapé",
+    "css": "--c-header-bg",
+    "help": "Vazio, segue o fundo da página."
+  },
+  {
+    "id": "color_header_text",
+    "type": "color",
+    "label": "Cabeçalho: texto",
+    "group": "Cabeçalho e rodapé",
+    "css": "--c-header-text",
+    "help": "Vazio, segue o texto da página."
+  },
+  {
+    "id": "color_footer_bg",
+    "type": "color",
+    "label": "Rodapé: fundo",
+    "group": "Cabeçalho e rodapé",
+    "default": "#2f3d31",
+    "css": "--c-footer-bg"
+  },
+  {
+    "id": "color_footer_text",
+    "type": "color",
+    "label": "Rodapé: texto",
+    "group": "Cabeçalho e rodapé",
+    "default": "#e9e4d8",
+    "css": "--c-footer-text"
+  },
+  {
+    "id": "font_heading",
     "type": "select",
     "label": "Fonte",
     "group": "Títulos",
     "options": [
       {
-        "value": "\"Bodoni Moda\",\"Bodoni Moda Fallback\"",
-        "label": "Bodoni Moda"
+        "value": "\"Fraunces\",\"Fraunces Fallback\"",
+        "label": "Fraunces"
       },
       {
-        "value": "\"Jost\",\"Jost Fallback\"",
-        "label": "Jost"
+        "value": "\"Lora\",\"Lora Fallback\"",
+        "label": "Lora"
+      },
+      {
+        "value": "\"Karla\",\"Karla Fallback\"",
+        "label": "Karla"
       },
       {
         "value": "Georgia",
@@ -113,8 +148,8 @@
         "label": "Fonte do sistema"
       }
     ],
-    "default": "\"Bodoni Moda\",\"Bodoni Moda Fallback\"",
-    "css": "--font-display"
+    "default": "\"Fraunces\",\"Fraunces Fallback\"",
+    "css": "--font-heading"
   },
   {
     "id": "heading_scale",
@@ -125,7 +160,7 @@
     "max": 130,
     "step": 5,
     "default": 100,
-    "css": "--heading-scale"
+    "css": "--h-scale"
   },
   {
     "id": "heading_weight",
@@ -136,6 +171,10 @@
       {
         "value": 300,
         "label": "Leve"
+      },
+      {
+        "value": 350,
+        "label": "Suave"
       },
       {
         "value": 400,
@@ -154,8 +193,8 @@
         "label": "Negrito"
       }
     ],
-    "default": 400,
-    "css": "--heading-weight"
+    "default": 350,
+    "css": "--h-weight"
   },
   {
     "id": "heading_case",
@@ -173,7 +212,7 @@
       }
     ],
     "default": "none",
-    "css": "--heading-case",
+    "css": "--h-case",
     "display": "buttons"
   },
   {
@@ -182,10 +221,10 @@
     "label": "Espaço entre letras",
     "group": "Títulos",
     "min": -4,
-    "max": 20,
+    "max": 16,
     "step": 1,
-    "default": -1,
-    "css": "--heading-tracking",
+    "default": 0,
+    "css": "--h-tracking",
     "help": "Em centésimos do tamanho da letra."
   },
   {
@@ -196,68 +235,61 @@
     "min": 90,
     "max": 140,
     "step": 2,
-    "default": 108,
-    "css": "--heading-leading"
+    "default": 104,
+    "css": "--h-leading"
   },
   {
-    "id": "subtitle_font",
+    "id": "heading_accent",
     "type": "select",
-    "label": "Fonte",
-    "group": "Subtítulos",
+    "label": "Palavras em destaque",
+    "group": "Títulos",
     "options": [
-      {
-        "value": "var(--sans)",
-        "label": "A do texto"
-      },
-      {
-        "value": "var(--display)",
-        "label": "A dos títulos"
-      }
-    ],
-    "default": "var(--sans)",
-    "css": "--subtitle-font",
-    "display": "buttons",
-    "help": "O texto logo abaixo do título nas seções de chamada, texto com banners e banner com produtos."
-  },
-  {
-    "id": "subtitle_size",
-    "type": "number",
-    "label": "Tamanho (px)",
-    "group": "Subtítulos",
-    "min": 13,
-    "max": 24,
-    "step": 1,
-    "default": 15,
-    "css": "--subtitle-size"
-  },
-  {
-    "id": "subtitle_style",
-    "type": "select",
-    "label": "Estilo",
-    "group": "Subtítulos",
-    "options": [
-      {
-        "value": "normal",
-        "label": "Normal"
-      },
       {
         "value": "italic",
         "label": "Itálico"
+      },
+      {
+        "value": "normal",
+        "label": "Normal"
       }
     ],
-    "default": "normal",
-    "css": "--subtitle-style",
+    "default": "italic",
+    "css": "--accent-style",
+    "display": "buttons",
+    "help": "Escreva *assim* no título para destacar uma palavra."
+  },
+  {
+    "id": "heading_accent_color",
+    "type": "select",
+    "label": "Cor das palavras em destaque",
+    "group": "Títulos",
+    "options": [
+      {
+        "value": 1,
+        "label": "Destaque"
+      },
+      {
+        "value": 0,
+        "label": "A do título"
+      }
+    ],
+    "default": 1,
+    "css": "--accent-mix",
     "display": "buttons"
   },
   {
-    "id": "font_text",
+    "id": "font_body",
     "type": "select",
     "label": "Fonte",
     "group": "Texto",
     "options": [
       {
-        "value": "\"Jost\",\"Jost Fallback\"",
-        "label": "Jost"
+        "value": "\"Karla\",\"Karla Fallback\"",
+        "label": "Karla"
+      },
+      {
+        "value": "\"Lora\",\"Lora Fallback\"",
+        "label": "Lora"
       },
       {
         "value": "system-ui, -apple-system, 'Segoe UI', Roboto",
@@ -266,28 +298,24 @@
       {
         "value": "Georgia",
         "label": "Georgia"
-      },
-      {
-        "value": "'Helvetica Neue', Helvetica",
-        "label": "Helvetica"
       }
     ],
-    "default": "\"Jost\",\"Jost Fallback\"",
-    "css": "--font-sans"
+    "default": "\"Karla\",\"Karla Fallback\"",
+    "css": "--font-body"
   },
   {
-    "id": "text_size",
+    "id": "body_size",
     "type": "number",
     "label": "Tamanho (px)",
     "group": "Texto",
     "min": 14,
-    "max": 18,
+    "max": 19,
     "step": 1,
     "default": 16,
     "css": "--text-size"
   },
   {
-    "id": "text_weight",
+    "id": "body_weight",
     "type": "select",
     "label": "Peso",
     "group": "Texto",
@@ -309,14 +337,14 @@
     "css": "--text-weight"
   },
   {
-    "id": "text_leading",
+    "id": "body_leading",
     "type": "number",
     "label": "Altura da linha (%)",
     "group": "Texto",
-    "min": 130,
+    "min": 140,
     "max": 200,
     "step": 5,
-    "default": 160,
+    "default": 165,
     "css": "--text-leading"
   },
   {
@@ -326,7 +354,7 @@
     "group": "Rótulos e sobretítulos",
     "options": [
       {
-        "value": "var(--sans)",
+        "value": "var(--body)",
         "label": "A do texto"
       },
       {
@@ -334,10 +362,10 @@
         "label": "A dos títulos"
       }
     ],
-    "default": "var(--sans)",
+    "default": "var(--body)",
     "css": "--label-font",
     "display": "buttons",
-    "help": "Os textos pequenos acima dos títulos, a trilha de navegação, os títulos do rodapé e links como \"Ver a coleção\"."
+    "help": "Os textos pequenos acima dos títulos, a trilha de navegação e os títulos do rodapé."
   },
   {
     "id": "label_size",
@@ -382,20 +410,81 @@
     "help": "Em centésimos do tamanho da letra."
   },
   {
-    "id": "button_background",
+    "id": "button_primary_bg",
     "type": "color",
-    "label": "Fundo",
+    "label": "Principal: fundo",
     "group": "Botões",
-    "css": "--button-background",
-    "help": "Vazio, segue a cor do texto."
+    "css": "--c-button-bg",
+    "help": "Vazio, segue a cor de destaque."
   },
   {
-    "id": "button_text",
+    "id": "button_primary_text",
     "type": "color",
-    "label": "Texto",
+    "label": "Principal: texto",
     "group": "Botões",
-    "css": "--button-text",
-    "help": "Vazio, segue a cor de fundo da página."
+    "css": "--c-button-text",
+    "help": "Vazio, segue o texto sobre o destaque."
+  },
+  {
+    "id": "button_secondary_bg",
+    "type": "color",
+    "label": "Secundário: fundo",
+    "group": "Botões",
+    "css": "--c-button2-bg",
+    "help": "Vazio, fica transparente."
+  },
+  {
+    "id": "button_secondary_text",
+    "type": "color",
+    "label": "Secundário: texto",
+    "group": "Botões",
+    "css": "--c-button2-text",
+    "help": "Vazio, segue o texto da página."
+  },
+  {
+    "id": "button_style",
+    "type": "select",
+    "label": "Estilo do principal",
+    "group": "Botões",
+    "options": [
+      {
+        "value": "solid",
+        "label": "Preenchido"
+      },
+      {
+        "value": "soft",
+        "label": "Suave"
+      },
+      {
+        "value": "outline",
+        "label": "Contorno"
+      }
+    ],
+    "default": "solid",
+    "display": "buttons"
+  },
+  {
+    "id": "button_size",
+    "type": "select",
+    "label": "Altura",
+    "group": "Botões",
+    "options": [
+      {
+        "value": "44px",
+        "label": "Baixa"
+      },
+      {
+        "value": "52px",
+        "label": "Média"
+      },
+      {
+        "value": "60px",
+        "label": "Alta"
+      }
+    ],
+    "default": "52px",
+    "css": "--btn-height",
+    "display": "buttons"
   },
   {
     "id": "button_radius",
@@ -403,10 +492,11 @@
     "label": "Cantos (px)",
     "group": "Botões",
     "min": 0,
-    "max": 28,
+    "max": 40,
     "step": 1,
-    "default": 0,
-    "css": "--button-radius"
+    "default": 40,
+    "css": "--btn-radius",
+    "help": "A partir de metade da altura, o botão vira uma pílula."
   },
   {
     "id": "button_case",
@@ -423,8 +513,8 @@
         "label": "Maiúsculas"
       }
     ],
-    "default": "uppercase",
-    "css": "--button-case",
+    "default": "none",
+    "css": "--btn-case",
     "display": "buttons"
   },
   {
@@ -435,8 +525,8 @@
     "min": 0,
     "max": 30,
     "step": 1,
-    "default": 16,
-    "css": "--button-tracking",
+    "default": 2,
+    "css": "--btn-tracking",
     "help": "Em centésimos do tamanho da letra."
   },
   {
@@ -444,22 +534,156 @@
     "type": "number",
     "label": "Largura máxima da página (px)",
     "group": "Layout",
-    "min": 1040,
-    "max": 1680,
+    "min": 1080,
+    "max": 1600,
     "step": 20,
-    "default": 1360,
+    "default": 1320,
     "css": "--page-width"
   },
   {
-    "id": "media_radius",
+    "id": "spacing",
+    "type": "select",
+    "label": "Espaço entre as seções",
+    "group": "Layout",
+    "options": [
+      {
+        "value": "0.7",
+        "label": "Compacto"
+      },
+      {
+        "value": "1",
+        "label": "Equilibrado"
+      },
+      {
+        "value": "1.35",
+        "label": "Arejado"
+      }
+    ],
+    "default": "1",
+    "css": "--space",
+    "display": "buttons"
+  },
+  {
+    "id": "radius",
     "type": "number",
-    "label": "Cantos das fotos (px)",
+    "label": "Cantos de cards e painéis (px)",
     "group": "Layout",
     "min": 0,
-    "max": 24,
-    "step": 1,
-    "default": 0,
-    "css": "--media-radius"
+    "max": 40,
+    "step": 2,
+    "default": 24,
+    "css": "--radius"
+  },
+  {
+    "id": "shape",
+    "type": "select",
+    "label": "Forma das imagens em destaque",
+    "group": "Layout",
+    "options": [
+      {
+        "value": "61% 39% 52% 48% / 44% 57% 43% 56%",
+        "label": "Orgânica"
+      },
+      {
+        "value": "999px 999px 32px 32px",
+        "label": "Arco"
+      },
+      {
+        "value": "50%",
+        "label": "Círculo"
+      },
+      {
+        "value": "32px",
+        "label": "Cantos suaves"
+      },
+      {
+        "value": "0px",
+        "label": "Retas"
+      }
+    ],
+    "default": "61% 39% 52% 48% / 44% 57% 43% 56%",
+    "css": "--shape",
+    "help": "Vale para o banner principal, imagem com texto, kit e categorias em círculo."
+  },
+  {
+    "id": "texture",
+    "type": "number",
+    "label": "Textura dos fundos (%)",
+    "group": "Layout",
+    "min": 0,
+    "max": 100,
+    "step": 10,
+    "default": 60,
+    "css": "--texture",
+    "help": "Os degradês suaves atrás das seções em destaque; 0 desliga."
+  },
+  {
+    "id": "logo_width",
+    "type": "number",
+    "label": "Largura no computador (px)",
+    "group": "Logo",
+    "min": 60,
+    "max": 280,
+    "step": 4,
+    "default": 140,
+    "css": "--logo-width"
+  },
+  {
+    "id": "logo_width_mobile",
+    "type": "number",
+    "label": "Largura no celular (px)",
+    "group": "Logo",
+    "min": 60,
+    "max": 200,
+    "step": 4,
+    "default": 112,
+    "css": "--logo-width-m"
+  },
+  {
+    "id": "logo_filter",
+    "type": "select",
+    "label": "Cor do logo",
+    "group": "Logo",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "default": "none",
+    "css": "--logo-filter",
+    "display": "buttons",
+    "help": "Branco ou preto deixam o logo legível sobre um fundo escuro ou claro."
+  },
+  {
+    "id": "card_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Card de produto",
+    "options": [
+      {
+        "value": "soft",
+        "label": "Cartão"
+      },
+      {
+        "value": "plain",
+        "label": "Simples"
+      },
+      {
+        "value": "outline",
+        "label": "Contorno"
+      }
+    ],
+    "default": "soft",
+    "display": "buttons"
   },
   {
     "id": "card_ratio",
@@ -511,8 +735,34 @@
     "min": 0,
     "max": 20,
     "step": 1,
-    "default": 12,
+    "default": 8,
     "css": "--card-inset"
+  },
+  {
+    "id": "card_align",
+    "type": "select",
+    "label": "Alinhamento do texto",
+    "group": "Card de produto",
+    "options": [
+      {
+        "value": "left",
+        "label": "Esquerda"
+      },
+      {
+        "value": "center",
+        "label": "Centro"
+      }
+    ],
+    "default": "left",
+    "css": "--card-align",
+    "display": "buttons"
+  },
+  {
+    "id": "card_hover",
+    "type": "boolean",
+    "label": "Segunda foto ao passar o mouse",
+    "group": "Card de produto",
+    "default": true
   },
   {
     "id": "card_discount",
@@ -521,7 +771,7 @@
     "group": "Card de produto",
     "options": [
       {
-        "value": "block",
+        "value": "inline-flex",
         "label": "Mostrar"
       },
       {
@@ -529,7 +779,7 @@
         "label": "Esconder"
       }
     ],
-    "default": "block",
+    "default": "inline-flex",
     "css": "--card-discount",
     "display": "buttons"
   },
@@ -551,6 +801,28 @@
     "default": "flex",
     "css": "--card-flags",
     "display": "buttons"
+  },
+  {
+    "id": "card_rating",
+    "type": "boolean",
+    "label": "Nota das avaliações",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "card_installments",
+    "type": "boolean",
+    "label": "Parcelas",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "card_pix",
+    "type": "boolean",
+    "label": "Preço no Pix",
+    "group": "Card de produto",
+    "default": true,
+    "help": "Quando a loja dá desconto no Pix, ele aparece no lugar das parcelas."
   },
   {
     "id": "quick_buy",
@@ -577,7 +849,28 @@
     ],
     "default": "view()",
     "css": "--motion-timeline",
-    "display": "buttons"
+    "display": "buttons",
+    "help": "Os textos e as fotos surgem devagar, conforme entram na tela."
+  },
+  {
+    "id": "breathe",
+    "type": "select",
+    "label": "Formas que respiram",
+    "group": "Animações",
+    "options": [
+      {
+        "value": "breathe",
+        "label": "Ligadas"
+      },
+      {
+        "value": "none",
+        "label": "Desligadas"
+      }
+    ],
+    "default": "breathe",
+    "css": "--breathe",
+    "display": "buttons",
+    "help": "As formas orgânicas mudam de contorno bem devagar."
   },
   {
     "id": "cart_layout",
@@ -622,7 +915,7 @@
         "type": "paragraph",
         "children": [
           {
-            "text": "Navegue pela loja e adicione produtos."
+            "text": "Que tal começar por um chá ou um óleo para relaxar?"
           }
         ]
       }
@@ -633,7 +926,7 @@
     "type": "text",
     "label": "Botão do carrinho vazio",
     "group": "Carrinho",
-    "default": "Iniciar compra",
+    "default": "Explorar a loja",
     "help": "Vazio, o botão não aparece."
   },
   {

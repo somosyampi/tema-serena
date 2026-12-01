@@ -12,8 +12,8 @@ const resized = (src: string, width: number) => `/_yampi/img?url=${encodeURIComp
 const sizesOf = (sizes: string | undefined, width: Props['width'], fill?: boolean) => sizes ?? (!fill && Number(width) > 0 ? `${Number(width)}px` : undefined)
 
 function sources(src: string, sizes?: string) {
-  // O redimensionador da plataforma só aceita fotos da Yampi: arquivo do tema vai como está.
-  if (src.startsWith('/')) return { srcSet: undefined, src, sizes: undefined }
+  // O redimensionador da plataforma só aceita fotos da Yampi: arquivo do tema e capa do YouTube vão como estão.
+  if (!/^(https:)?\/\/[\w-]+\.yampi\.me\//.test(src)) return { srcSet: undefined, src, sizes: undefined }
   const fractions = [...(sizes ?? '').matchAll(/(\d+)vw/g)].map((match) => Number(match[1]) / 100)
   const widths = fractions.length ? WIDTHS.filter((width) => width >= 640 * Math.min(...fractions)) : WIDTHS
   return { srcSet: widths.map((width) => `${resized(src, width)} ${width}w`).join(', '), src: resized(src, widths[widths.length - 1]), sizes }
@@ -23,7 +23,8 @@ export function getImageProps({ src, sizes, fill, priority, quality, unoptimized
   return { props: { decoding: 'async' as const, ...sources(src, sizesOf(sizes, rest.width, fill)), ...rest } }
 }
 
-export default function Image({ src, sizes, fill, priority, quality, unoptimized, placeholder, style, loading, fetchPriority, ...rest }: Props) {
+// Como no next/image, a imagem sem `loading` é preguiçosa: o React pré-carrega no HTML toda imagem que não for.
+export default function Image({ src, sizes, fill, priority, quality, unoptimized, placeholder, style, loading = priority ? 'eager' : 'lazy', fetchPriority, ...rest }: Props) {
   const image = sources(src, sizesOf(sizes, rest.width, fill))
   if (loading === 'eager' || priority) preload(image.src, { as: 'image', imageSrcSet: image.srcSet, imageSizes: image.sizes, fetchPriority })
 

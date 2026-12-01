@@ -10,10 +10,26 @@
   ],
   "settings": [
     {
-      "id": "title",
+      "id": "eyebrow",
       "type": "text",
+      "label": "Sobretítulo",
+      "default": "",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
       "label": "Título",
-      "default": "Compre por categoria"
+      "default": "Explore por *categoria*",
+      "group": "Conteúdo",
+      "help": "Cada linha é uma linha do título; *assim* destaca uma palavra."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "",
+      "group": "Conteúdo"
     },
     {
       "id": "items",
@@ -32,13 +48,227 @@
           "label": "Imagem",
           "help": "Vazio, vale a capa da categoria."
         }
-      ]
+      ],
+      "help": "Vazio, mostra as categorias principais da loja."
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "options": [
+        {
+          "value": "circles",
+          "label": "Círculos"
+        },
+        {
+          "value": "cards",
+          "label": "Cartões"
+        },
+        {
+          "value": "list",
+          "label": "Lista"
+        }
+      ],
+      "default": "circles",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Por linha no computador",
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "default": 4,
+      "group": "Layout"
     },
     {
       "id": "names",
       "type": "boolean",
       "label": "Mostrar os nomes",
-      "default": true
+      "default": true,
+      "group": "Layout"
+    },
+    {
+      "id": "icon",
+      "type": "select",
+      "label": "Ícone sem foto",
+      "options": [
+        {
+          "value": "folha",
+          "label": "Folha / Natural",
+          "image": "/icons/folha.svg"
+        },
+        {
+          "value": "gota",
+          "label": "Gota / Hidratação",
+          "image": "/icons/gota.svg"
+        },
+        {
+          "value": "lua",
+          "label": "Lua / Sono",
+          "image": "/icons/lua.svg"
+        },
+        {
+          "value": "sol",
+          "label": "Sol / Energia",
+          "image": "/icons/sol.svg"
+        },
+        {
+          "value": "broto",
+          "label": "Broto / Crescimento",
+          "image": "/icons/broto.svg"
+        },
+        {
+          "value": "lotus",
+          "label": "Lótus / Equilíbrio",
+          "image": "/icons/lotus.svg"
+        },
+        {
+          "value": "onda",
+          "label": "Onda / Calma",
+          "image": "/icons/onda.svg"
+        },
+        {
+          "value": "montanha",
+          "label": "Montanha / Foco",
+          "image": "/icons/montanha.svg"
+        },
+        {
+          "value": "chama",
+          "label": "Chama / Aromas",
+          "image": "/icons/chama.svg"
+        },
+        {
+          "value": "xicara",
+          "label": "Xícara / Chás",
+          "image": "/icons/xicara.svg"
+        },
+        {
+          "value": "respiro",
+          "label": "Vento / Respiração",
+          "image": "/icons/respiro.svg"
+        },
+        {
+          "value": "brilho",
+          "label": "Brilho / Autocuidado",
+          "image": "/icons/brilho.svg"
+        },
+        {
+          "value": "coracao",
+          "label": "Coração / Cuidado",
+          "image": "/icons/coracao.svg"
+        },
+        {
+          "value": "entrega",
+          "label": "Frete / Entrega",
+          "image": "/icons/entrega.svg"
+        },
+        {
+          "value": "cartao",
+          "label": "Cartão / Parcelas",
+          "image": "/icons/cartao.svg"
+        },
+        {
+          "value": "pix",
+          "label": "Pix / Desconto",
+          "image": "/icons/pix.svg"
+        },
+        {
+          "value": "cadeado",
+          "label": "Segurança",
+          "image": "/icons/cadeado.svg"
+        },
+        {
+          "value": "troca",
+          "label": "Troca / Devolução",
+          "image": "/icons/troca.svg"
+        },
+        {
+          "value": "presente",
+          "label": "Presente / Brinde",
+          "image": "/icons/presente.svg"
+        },
+        {
+          "value": "conversa",
+          "label": "Atendimento",
+          "image": "/icons/conversa.svg"
+        },
+        {
+          "value": "relogio",
+          "label": "Prazo / Tempo",
+          "image": "/icons/relogio.svg"
+        }
+      ],
+      "default": "folha",
+      "display": "images",
+      "group": "Layout"
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "default",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
     }
   ]
 }

@@ -15,6 +15,15 @@
     {
       "id": "related",
       "type": "product-related"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks",
+      "settings": {
+        "layout": "strip",
+        "tone": "surface",
+        "padding": "s"
+      }
     }
   ]
 }

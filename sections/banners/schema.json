@@ -1,5 +1,5 @@
 {
-  "name": "Banners",
+  "name": "Banners promocionais",
   "icon": "banner",
   "pages": [
     "home",
@@ -19,16 +19,82 @@
       "id": "mosaic",
       "type": "boolean",
       "label": "Mosaico",
-      "default": false
+      "default": false,
+      "help": "Com três banners, o primeiro fica maior."
     },
     {
       "id": "flip",
       "type": "boolean",
       "label": "Inverter o mosaico",
+      "default": false,
       "visible_if": {
         "mosaic": true
-      },
-      "default": false
+      }
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "default",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
     }
   ]
 }

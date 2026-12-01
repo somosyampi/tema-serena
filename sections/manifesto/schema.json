@@ -1,0 +1,274 @@
+{
+  "name": "Manifesto",
+  "icon": "quote",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "groups": [
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "icon",
+      "type": "select",
+      "label": "Símbolo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum",
+          "image": "/icons/nenhum.svg"
+        },
+        {
+          "value": "folha",
+          "label": "Folha / Natural",
+          "image": "/icons/folha.svg"
+        },
+        {
+          "value": "gota",
+          "label": "Gota / Hidratação",
+          "image": "/icons/gota.svg"
+        },
+        {
+          "value": "lua",
+          "label": "Lua / Sono",
+          "image": "/icons/lua.svg"
+        },
+        {
+          "value": "sol",
+          "label": "Sol / Energia",
+          "image": "/icons/sol.svg"
+        },
+        {
+          "value": "broto",
+          "label": "Broto / Crescimento",
+          "image": "/icons/broto.svg"
+        },
+        {
+          "value": "lotus",
+          "label": "Lótus / Equilíbrio",
+          "image": "/icons/lotus.svg"
+        },
+        {
+          "value": "onda",
+          "label": "Onda / Calma",
+          "image": "/icons/onda.svg"
+        },
+        {
+          "value": "montanha",
+          "label": "Montanha / Foco",
+          "image": "/icons/montanha.svg"
+        },
+        {
+          "value": "chama",
+          "label": "Chama / Aromas",
+          "image": "/icons/chama.svg"
+        },
+        {
+          "value": "xicara",
+          "label": "Xícara / Chás",
+          "image": "/icons/xicara.svg"
+        },
+        {
+          "value": "respiro",
+          "label": "Vento / Respiração",
+          "image": "/icons/respiro.svg"
+        },
+        {
+          "value": "brilho",
+          "label": "Brilho / Autocuidado",
+          "image": "/icons/brilho.svg"
+        },
+        {
+          "value": "coracao",
+          "label": "Coração / Cuidado",
+          "image": "/icons/coracao.svg"
+        },
+        {
+          "value": "entrega",
+          "label": "Frete / Entrega",
+          "image": "/icons/entrega.svg"
+        },
+        {
+          "value": "cartao",
+          "label": "Cartão / Parcelas",
+          "image": "/icons/cartao.svg"
+        },
+        {
+          "value": "pix",
+          "label": "Pix / Desconto",
+          "image": "/icons/pix.svg"
+        },
+        {
+          "value": "cadeado",
+          "label": "Segurança",
+          "image": "/icons/cadeado.svg"
+        },
+        {
+          "value": "troca",
+          "label": "Troca / Devolução",
+          "image": "/icons/troca.svg"
+        },
+        {
+          "value": "presente",
+          "label": "Presente / Brinde",
+          "image": "/icons/presente.svg"
+        },
+        {
+          "value": "conversa",
+          "label": "Atendimento",
+          "image": "/icons/conversa.svg"
+        },
+        {
+          "value": "relogio",
+          "label": "Prazo / Tempo",
+          "image": "/icons/relogio.svg"
+        }
+      ],
+      "default": "folha",
+      "display": "images"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Nosso manifesto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "quote",
+      "type": "textarea",
+      "label": "Frase",
+      "default": "Acreditamos que *cuidar de si*\nnão é luxo: é um gesto diário,\nsimples e possível.",
+      "group": "Conteúdo",
+      "help": "Cada linha é uma linha da frase; *assim* destaca uma palavra."
+    },
+    {
+      "id": "author",
+      "type": "text",
+      "label": "Assinatura",
+      "default": "",
+      "group": "Conteúdo",
+      "placeholder": "Ana, fundadora"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Link: texto",
+      "default": "",
+      "group": "Conteúdo",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link: link",
+      "default": "/",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho da frase",
+      "options": [
+        {
+          "value": "l",
+          "label": "Grande"
+        },
+        {
+          "value": "xl",
+          "label": "Muito grande"
+        }
+      ],
+      "default": "l",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "options": [
+        {
+          "value": "center",
+          "label": "Centro"
+        },
+        {
+          "value": "left",
+          "label": "Esquerda"
+        }
+      ],
+      "default": "center",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "default",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    }
+  ]
+}

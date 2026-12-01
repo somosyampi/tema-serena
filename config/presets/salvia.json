@@ -1,0 +1,28 @@
+{
+  "name": "Sálvia",
+  "settings": {
+    "color_background": "#f4f1ea",
+    "color_surface": "#e9e4d8",
+    "color_text": "#28322a",
+    "color_muted": "#5b6459",
+    "color_accent": "#56704f",
+    "color_on_accent": "#ffffff",
+    "color_border": "#d8d1c2",
+    "color_sale": "#a4573d",
+    "color_on_sale": "#ffffff",
+    "color_announcement_bg": "#2f3d31",
+    "color_announcement_text": "#eee9de",
+    "color_footer_bg": "#2f3d31",
+    "color_footer_text": "#e9e4d8",
+    "font_heading": "\"Fraunces\",\"Fraunces Fallback\"",
+    "heading_weight": 350,
+    "heading_scale": 100,
+    "font_body": "\"Karla\",\"Karla Fallback\"",
+    "button_style": "solid",
+    "button_radius": 40,
+    "shape": "61% 39% 52% 48% / 44% 57% 43% 56%",
+    "card_style": "soft",
+    "radius": 24,
+    "logo_filter": "none"
+  }
+}
