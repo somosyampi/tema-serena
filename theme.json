@@ -19,7 +19,7 @@
       "Kit ou assinatura em destaque, com o preço e o que vem na caixa",
       "Três estilos prontos: Sálvia, Areia e Noite",
       "Cores, fontes, botões, cards e formas ajustáveis no editor",
-      "Filtros, ordenação e paginação nas categorias e na busca",
+      "Cabeçalho, carrinho, card, galeria, filtros e rodapé em três estilos",
       "Página de produto com variações, parcelas, Pix e avaliações"
     ],
     "changes": [
@@ -50,6 +50,14 @@
       {
         "src": "catalogo/categoria-celular.webp",
         "alt": "Categoria Bolsas no celular"
+      },
+      {
+        "src": "catalogo/areia-computador.webp",
+        "alt": "Estilo Areia no computador, em terracota, com o cabeçalho centralizado e o menu embaixo do logo"
+      },
+      {
+        "src": "catalogo/noite-computador.webp",
+        "alt": "Estilo Noite no computador, escuro, com o cabeçalho mínimo e transparente sobre o banner"
       }
     ]
   }
