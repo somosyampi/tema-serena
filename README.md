@@ -49,7 +49,7 @@ trabalhar no tema.
 ## Fontes
 
 O tema serve as próprias fontes, em `public/fonts/`, só em woff2 e nos subconjuntos latin e latin-ext. As três
-vêm do Google Fonts, com a licença SIL Open Font License 1.1 ([`public/fonts/OFL.txt`](public/fonts/OFL.txt)):
+vêm do Google Fonts, com a licença SIL Open Font License 1.1 ([`fonts/OFL.txt`](fonts/OFL.txt)):
 
 - [Fraunces](https://fonts.google.com/specimen/Fraunces), dos títulos, na versão suave;
 - [Lora](https://fonts.google.com/specimen/Lora), a outra opção com serifa, para títulos ou texto;
