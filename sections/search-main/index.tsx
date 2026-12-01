@@ -19,5 +19,5 @@ export default function SearchMain({ settings, store, model }: Props) {
     )
   if (model.page !== 'listing') return null
 
-  return <Catalog store={store} listing={{ ...model.listing, title: fill(settings.title) || model.listing.title }} settings={settings} globals={model.settings} empty={fill(settings.empty_text)} after={popular} />
+  return <Catalog store={store} listing={{ ...model.listing, title: fill(settings.title) || model.listing.title }} settings={settings} globals={model.settings} empty={fill(settings.empty_text)} after={model.listing.total ? null : popular} />
 }
