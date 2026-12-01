@@ -22,7 +22,7 @@
     "button_style": "outline",
     "button_radius": 40,
     "shape": "50%",
-    "card_style": "outline",
+    "card_style": "overlay",
     "radius": 28,
     "texture": 80,
     "logo_filter": "brightness(0) invert(1)",

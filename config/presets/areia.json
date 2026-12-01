@@ -26,7 +26,7 @@
     "button_case": "uppercase",
     "button_tracking": 14,
     "shape": "999px 999px 32px 32px",
-    "card_style": "plain",
+    "card_style": "editorial",
     "card_ratio": "3 / 4",
     "radius": 12,
     "logo_filter": "none",
@@ -37,6 +37,7 @@
     "header_style": "centered",
     "header_sticky": true,
     "header_transparent": false,
-    "mobile_menu": "full"
+    "mobile_menu": "full",
+    "card_align": "center"
   }
 }

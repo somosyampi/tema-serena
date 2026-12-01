@@ -17,7 +17,9 @@ export default function Shelf({ settings, store, model, preview }: Props) {
                 <span className="card-media">
                   <img className="example" src={EXAMPLE_IMAGE} alt="" />
                 </span>
-                <span className="card-name">Produto da coleção</span>
+                <span className="card-body">
+                  <span className="card-link">Produto da coleção</span>
+                </span>
               </li>
             ))}
           </ul>

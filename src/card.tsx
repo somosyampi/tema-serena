@@ -31,25 +31,23 @@ function Card({ product, options, sizes = CARD_SIZES, eager = false }: { product
 
   return (
     <li className="card">
-      <a href={`/${product.slug}/p`} className="card-link">
-        <span className="card-media">
-          {first && <Image src={first.url} alt="" fill sizes={sizes} loading={eager ? 'eager' : 'lazy'} />}
-          {options.hover && second && <Image src={second.url} alt="" fill sizes={sizes} loading="lazy" className="card-alt" />}
-          <span className="card-badges">
-            {prices.has_promotion && prices.percent_discount >= 1 && <span className="badge badge-sale">−{Math.round(prices.percent_discount)}%</span>}
-            <Flags flags={product.flags?.data} />
-          </span>
+      <span className="card-media">
+        {first && <Image src={first.url} alt="" fill sizes={sizes} loading={eager ? 'eager' : 'lazy'} />}
+        {options.hover && second && <Image src={second.url} alt="" fill sizes={sizes} loading="lazy" className="card-alt" />}
+        <span className="card-badges">
+          {prices.has_promotion && prices.percent_discount >= 1 && <span className="badge badge-sale">−{Math.round(prices.percent_discount)}%</span>}
+          <Flags flags={product.flags?.data} />
         </span>
-        <span className="card-name">{product.name}</span>
-      </a>
-      {options.rating && product.total_approved_reviews ? <Rating value={product.rating} count={product.total_approved_reviews} /> : null}
-      <Price prices={prices} />
-      {(pix || installments) && (
-        <p className="card-note">
-          {pix ? `${brl(pix)} no Pix` : `ou ${installments}`}
-        </p>
-      )}
-      {quick && <QuickBuy skuId={quick} name={product.name} labels={QUICK_LABELS} />}
+        {quick && <QuickBuy skuId={quick} name={product.name} labels={QUICK_LABELS} />}
+      </span>
+      <div className="card-body">
+        <a href={`/${product.slug}/p`} className="card-link">
+          {product.name}
+        </a>
+        {options.rating && product.total_approved_reviews ? <Rating value={product.rating} count={product.total_approved_reviews} /> : null}
+        <Price prices={prices} />
+        {(pix || installments) && <p className="card-note">{pix ? `${brl(pix)} no Pix` : `ou ${installments}`}</p>}
+      </div>
     </li>
   )
 }

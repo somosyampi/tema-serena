@@ -763,6 +763,29 @@
     "display": "buttons"
   },
   {
+    "id": "card_style",
+    "type": "select",
+    "label": "Card de produto",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "soft",
+        "label": "Cartão"
+      },
+      {
+        "value": "editorial",
+        "label": "Editorial"
+      },
+      {
+        "value": "overlay",
+        "label": "Sobre a foto"
+      }
+    ],
+    "default": "soft",
+    "display": "buttons",
+    "help": "Cartão põe o texto num fundo suave; editorial usa a foto em arco e o nome com a fonte dos títulos; sobre a foto leva o nome e o preço para dentro da imagem."
+  },
+  {
     "id": "gallery_style",
     "type": "select",
     "label": "Fotos do produto",
@@ -798,28 +821,6 @@
     "default": "sidebar",
     "display": "buttons",
     "help": "No celular, os filtros abrem sempre num painel."
-  },
-  {
-    "id": "card_style",
-    "type": "select",
-    "label": "Estilo",
-    "group": "Card de produto",
-    "options": [
-      {
-        "value": "soft",
-        "label": "Cartão"
-      },
-      {
-        "value": "plain",
-        "label": "Simples"
-      },
-      {
-        "value": "outline",
-        "label": "Contorno"
-      }
-    ],
-    "default": "soft",
-    "display": "buttons"
   },
   {
     "id": "card_ratio",
@@ -861,7 +862,8 @@
     ],
     "default": "contain",
     "css": "--card-fit",
-    "display": "buttons"
+    "display": "buttons",
+    "help": "No card \"Sobre a foto\", a foto sempre preenche."
   },
   {
     "id": "card_inset",
