@@ -34,7 +34,7 @@ export default function Testimonials({ settings, store, preview }: Props) {
   return (
     <Section settings={settings} name="testimonials" data-photos={large ? 'large' : undefined}>
       <Head settings={settings} storeUrl={store.base_url} />
-      <ul className="quotes" style={{ '--visible': settings.visible } as CSSProperties}>
+      <ul className="quotes" role="region" aria-label={(settings.title || 'Depoimentos').replaceAll('*', '')} tabIndex={0} style={{ '--visible': settings.visible } as CSSProperties}>
         {quotes.map((quote, index) => (
           <li key={index} className="quote">
             {large && quote.photo && (

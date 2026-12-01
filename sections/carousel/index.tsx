@@ -10,7 +10,7 @@ export default function Carousel({ settings, store, preview }: Props) {
   return (
     <Section settings={settings} name="carousel" data-ratio={settings.ratio}>
       <Head settings={settings} storeUrl={store.base_url} />
-      <ul className="reel" role="region" aria-label={settings.title || 'Galeria de imagens'} tabIndex={0} style={{ '--per': per } as CSSProperties}>
+      <ul className="reel" role="region" aria-label={(settings.title || 'Galeria de imagens').replaceAll('*', '')} tabIndex={0} style={{ '--per': per } as CSSProperties}>
         {banners.map((banner) => (
           <li key={banner.id}>
             <figure>
