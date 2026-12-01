@@ -4216,7 +4216,7 @@ button.gallery-main:enabled {
     overflow-y: auto;
   }
 
-  .s-product[data-gallery='side'] .gallery-main {
+  .s-product[data-gallery='side'] .gallery:has(.gallery-thumbs) .gallery-main {
     grid-area: 1 / 2;
   }
 
