@@ -24,11 +24,13 @@
     "card_style": "soft",
     "radius": 24,
     "logo_filter": "none",
-    "header_layout": "left",
-    "menu_style": "inline",
     "footer_style": "columns",
     "gallery_style": "side",
     "filters_style": "sidebar",
-    "cart_layout": "drawer"
+    "cart_layout": "drawer",
+    "header_style": "classic",
+    "header_sticky": true,
+    "header_transparent": false,
+    "mobile_menu": "drawer"
   }
 }

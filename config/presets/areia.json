@@ -30,11 +30,13 @@
     "card_ratio": "3 / 4",
     "radius": 12,
     "logo_filter": "none",
-    "header_layout": "center",
-    "menu_style": "inline",
     "footer_style": "centered",
     "gallery_style": "below",
     "filters_style": "drawer",
-    "cart_layout": "dropdown"
+    "cart_layout": "dropdown",
+    "header_style": "centered",
+    "header_sticky": true,
+    "header_transparent": false,
+    "mobile_menu": "full"
   }
 }

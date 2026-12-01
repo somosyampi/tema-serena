@@ -11,19 +11,22 @@ const CART_LABELS = { open_one: 'Abrir sacola, {count} item', open_other: 'Abrir
 
 export default function Header({ settings, store, model }: Props) {
   const links = (settings.links as Settings[]).filter((link) => link.label)
+  const styles = model.settings
 
   return (
     <header
       className="header"
-      data-logo={model.settings.header_layout as string}
-      data-menu={model.settings.menu_style as string}
+      data-style={styles.header_style as string}
+      data-mobile-menu={styles.mobile_menu as string}
       data-search={settings.search_style}
-      data-sticky={settings.sticky || undefined}
+      data-sticky={styles.header_sticky || undefined}
+      data-transparent={styles.header_transparent || undefined}
       data-line={settings.border || undefined}
     >
       <div className="header-bar">
         <button className="icon-button menu-open" popoverTarget="menu" aria-label="Abrir menu">
           <MenuIcon />
+          <span className="menu-label">Menu</span>
         </button>
 
         <a href="/" className="logo">

@@ -8,19 +8,12 @@
   "static": true,
   "settings": [
     {
-      "id": "sticky",
-      "type": "boolean",
-      "label": "Fixo ao rolar a página",
-      "default": true,
-      "group": "Layout",
-      "help": "A posição do logo e o estilo do menu ficam nas configurações do tema."
-    },
-    {
       "id": "border",
       "type": "boolean",
       "label": "Linha abaixo do cabeçalho",
       "default": false,
-      "group": "Layout"
+      "group": "Layout",
+      "help": "O estilo do cabeçalho, fixar ao rolar e o fundo transparente ficam nas configurações do tema, em Estilos."
     },
     {
       "id": "promotions",

@@ -664,41 +664,58 @@
     "help": "Branco ou preto deixam o logo legível sobre um fundo escuro ou claro."
   },
   {
-    "id": "header_layout",
+    "id": "header_style",
     "type": "select",
-    "label": "Logo do cabeçalho",
+    "label": "Cabeçalho",
     "group": "Estilos",
     "options": [
       {
-        "value": "left",
-        "label": "À esquerda"
+        "value": "classic",
+        "label": "Logo à esquerda, menu na linha"
       },
       {
-        "value": "center",
-        "label": "No centro"
+        "value": "centered",
+        "label": "Logo no centro, menu embaixo"
+      },
+      {
+        "value": "minimal",
+        "label": "Mínimo, menu na gaveta"
       }
     ],
-    "default": "left",
-    "display": "buttons"
+    "default": "classic"
   },
   {
-    "id": "menu_style",
+    "id": "header_sticky",
+    "type": "boolean",
+    "label": "Cabeçalho fixo ao rolar a página",
+    "group": "Estilos",
+    "default": true
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Cabeçalho transparente sobre o banner principal",
+    "group": "Estilos",
+    "default": false,
+    "help": "Na página inicial, quando ela começa pelo banner principal. Sobre uma foto de ponta a ponta, o texto fica claro."
+  },
+  {
+    "id": "mobile_menu",
     "type": "select",
-    "label": "Menu no computador",
+    "label": "Menu no celular",
     "group": "Estilos",
     "options": [
       {
-        "value": "inline",
-        "label": "Links no topo"
+        "value": "drawer",
+        "label": "Gaveta lateral"
       },
       {
-        "value": "drawer",
-        "label": "Menu lateral"
+        "value": "full",
+        "label": "Tela cheia"
       }
     ],
-    "default": "inline",
-    "display": "buttons",
-    "help": "No celular, o menu abre sempre na lateral."
+    "default": "drawer",
+    "display": "buttons"
   },
   {
     "id": "cart_layout",

@@ -26,11 +26,13 @@
     "radius": 28,
     "texture": 80,
     "logo_filter": "brightness(0) invert(1)",
-    "header_layout": "left",
-    "menu_style": "drawer",
     "footer_style": "compact",
     "gallery_style": "side",
     "filters_style": "drawer",
-    "cart_layout": "drawer"
+    "cart_layout": "drawer",
+    "header_style": "minimal",
+    "header_sticky": true,
+    "header_transparent": true,
+    "mobile_menu": "drawer"
   }
 }
