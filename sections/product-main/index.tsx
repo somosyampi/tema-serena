@@ -20,7 +20,7 @@ export default function ProductMain({ settings, store, model }: Props) {
   const highlights = (settings.highlights as Settings[]).filter((item) => item.text)
 
   return (
-    <div className="s s-product" data-gallery={settings.gallery}>
+    <div className="s s-product" data-gallery={model.settings.gallery_style as string}>
       <JsonLd
         data={productSchema({
           id: product.id,

@@ -71,12 +71,12 @@ export function Catalog({ store, listing, settings, globals, empty, after }: Pro
   const siblings = settings.show_subcategories ? (parent?.children?.data ?? []) : []
   const href = (next: ListingState) => listingHref(listing.base, next, listing.extra)
   const sorts = ORDER.filter((sort) => settings[`sort_${sort}`])
-  const facets = settings.filters === 'hidden' ? [] : listing.facets
+  const facets = settings.show_filters === false ? [] : listing.facets
   const filtering = Object.values(state.filters ?? {}).flat().length
   const count = plural('{count} produto', '{count} produtos', listing.total)
 
   return (
-    <div className="s s-listing" data-filters={settings.filters} data-align={settings.title_align}>
+    <div className="s s-listing" data-filters={globals.filters_style} data-align={settings.title_align}>
       <header className="listing-head">
         {settings.show_breadcrumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={listing.title} siteUrl={listing.siteUrl} />}
         <h1>{listing.title}</h1>

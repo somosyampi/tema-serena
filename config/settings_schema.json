@@ -873,10 +873,106 @@
     "help": "As formas orgânicas mudam de contorno bem devagar."
   },
   {
+    "id": "header_layout",
+    "type": "select",
+    "label": "Logo do cabeçalho",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "left",
+        "label": "À esquerda"
+      },
+      {
+        "value": "center",
+        "label": "No centro"
+      }
+    ],
+    "default": "left",
+    "display": "buttons"
+  },
+  {
+    "id": "menu_style",
+    "type": "select",
+    "label": "Menu no computador",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "inline",
+        "label": "Links no topo"
+      },
+      {
+        "value": "drawer",
+        "label": "Menu lateral"
+      }
+    ],
+    "default": "inline",
+    "display": "buttons",
+    "help": "No celular, o menu abre sempre na lateral."
+  },
+  {
+    "id": "footer_style",
+    "type": "select",
+    "label": "Rodapé",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "columns",
+        "label": "Colunas"
+      },
+      {
+        "value": "centered",
+        "label": "Centralizado"
+      },
+      {
+        "value": "compact",
+        "label": "Compacto"
+      }
+    ],
+    "default": "columns",
+    "display": "buttons"
+  },
+  {
+    "id": "gallery_style",
+    "type": "select",
+    "label": "Fotos do produto",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "side",
+        "label": "Miniaturas ao lado"
+      },
+      {
+        "value": "below",
+        "label": "Miniaturas abaixo"
+      }
+    ],
+    "default": "side",
+    "display": "buttons"
+  },
+  {
+    "id": "filters_style",
+    "type": "select",
+    "label": "Filtros das vitrines",
+    "group": "Estilos",
+    "options": [
+      {
+        "value": "sidebar",
+        "label": "Na lateral"
+      },
+      {
+        "value": "drawer",
+        "label": "Num painel"
+      }
+    ],
+    "default": "sidebar",
+    "display": "buttons",
+    "help": "No celular, os filtros abrem sempre num painel."
+  },
+  {
     "id": "cart_layout",
     "type": "select",
-    "label": "Formato",
-    "group": "Carrinho",
+    "label": "Carrinho",
+    "group": "Estilos",
     "display": "buttons",
     "options": [
       {

@@ -67,27 +67,12 @@
       "group": "Produtos"
     },
     {
-      "id": "filters",
-      "type": "select",
+      "id": "show_filters",
+      "type": "boolean",
       "label": "Filtros",
-      "options": [
-        {
-          "value": "sidebar",
-          "label": "Na lateral"
-        },
-        {
-          "value": "drawer",
-          "label": "Num painel"
-        },
-        {
-          "value": "hidden",
-          "label": "Esconder"
-        }
-      ],
-      "default": "sidebar",
-      "display": "buttons",
+      "default": true,
       "group": "Filtros",
-      "help": "No celular, os filtros abrem sempre num painel."
+      "help": "Onde eles aparecem (na lateral ou num painel) fica nas configurações do tema, em Vitrine."
     },
     {
       "id": "sort_best_sellers",

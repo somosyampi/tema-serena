@@ -6,7 +6,7 @@ import { Title, type Props } from '../../src/shared'
 const NETWORKS: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube', pinterest: 'Pinterest', facebook: 'Facebook', twitter: 'X' }
 const cnpj = (digits: string) => digits.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5')
 
-export default function Footer({ settings, store }: Props) {
+export default function Footer({ settings, store, model }: Props) {
   const { company } = store
   const profiles = Object.entries(NETWORKS).flatMap(([network, label]) => (settings[network] && company.social[`${network}_url`] ? [{ label, url: company.social[`${network}_url`] as string }] : []))
   const whatsapp = settings.whatsapp && company.whatsapp?.number ? company.whatsapp : null
@@ -16,7 +16,7 @@ export default function Footer({ settings, store }: Props) {
   const about = settings.text || store.description
 
   return (
-    <footer className="footer">
+    <footer className="footer" data-style={model.settings.footer_style as string}>
       <div className="footer-top">
         <div className="footer-brand">
           <Icon name={settings.icon} className="footer-mark" />

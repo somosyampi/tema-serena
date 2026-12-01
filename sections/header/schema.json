@@ -8,48 +8,12 @@
   "static": true,
   "settings": [
     {
-      "id": "logo_position",
-      "type": "select",
-      "label": "Logo",
-      "options": [
-        {
-          "value": "left",
-          "label": "À esquerda"
-        },
-        {
-          "value": "center",
-          "label": "No centro"
-        }
-      ],
-      "default": "left",
-      "display": "buttons",
-      "group": "Layout"
-    },
-    {
-      "id": "menu_style",
-      "type": "select",
-      "label": "Menu no computador",
-      "options": [
-        {
-          "value": "inline",
-          "label": "Links no topo"
-        },
-        {
-          "value": "drawer",
-          "label": "Menu lateral"
-        }
-      ],
-      "default": "inline",
-      "display": "buttons",
-      "group": "Layout",
-      "help": "No celular, o menu abre sempre na lateral."
-    },
-    {
       "id": "sticky",
       "type": "boolean",
       "label": "Fixo ao rolar a página",
       "default": true,
-      "group": "Layout"
+      "group": "Layout",
+      "help": "A posição do logo e o estilo do menu ficam nas configurações do tema."
     },
     {
       "id": "border",

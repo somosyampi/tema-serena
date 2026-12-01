@@ -15,8 +15,8 @@ export default function Header({ settings, store, model }: Props) {
   return (
     <header
       className="header"
-      data-logo={settings.logo_position}
-      data-menu={settings.menu_style}
+      data-logo={model.settings.header_layout as string}
+      data-menu={model.settings.menu_style as string}
       data-search={settings.search_style}
       data-sticky={settings.sticky || undefined}
       data-line={settings.border || undefined}

@@ -29,6 +29,12 @@
     "card_style": "plain",
     "card_ratio": "3 / 4",
     "radius": 12,
-    "logo_filter": "none"
+    "logo_filter": "none",
+    "header_layout": "center",
+    "menu_style": "inline",
+    "footer_style": "centered",
+    "gallery_style": "below",
+    "filters_style": "drawer",
+    "cart_layout": "dropdown"
   }
 }

@@ -17,6 +17,9 @@ $ yampi theme push -m "Troca o título do banner"
 
 - Três estilos prontos, Sálvia, Areia e Noite, e configurações globais de cores, tipografia, botões, layout, cards
   de produto, formas das imagens, textura e animações.
+- Estilos para combinar: logo à esquerda ou no centro, menu no topo ou lateral, rodapé em colunas, centralizado ou
+  compacto, carrinho lateral ou flutuante, miniaturas das fotos ao lado ou abaixo e filtros na lateral ou num
+  painel. Os presets combinam esses estilos.
 - Seções do nicho: rituais (o passo a passo com os produtos de cada etapa), bem-estar por intenção, kit ou
   assinatura em destaque e manifesto.
 - Banner principal, banners promocionais, carrossel de imagens, vitrine de coleção, produtos em destaque,
