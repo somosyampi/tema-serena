@@ -838,6 +838,10 @@
       {
         "value": "drawer",
         "label": "Num painel"
+      },
+      {
+        "value": "top",
+        "label": "Numa barra no topo"
       }
     ],
     "default": "sidebar",

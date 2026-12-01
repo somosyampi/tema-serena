@@ -32,7 +32,7 @@
     "logo_filter": "none",
     "footer_style": "centered",
     "gallery_style": "below",
-    "filters_style": "drawer",
+    "filters_style": "top",
     "cart_layout": "modal",
     "header_style": "centered",
     "header_sticky": true,
