@@ -508,7 +508,7 @@ button {
   animation-delay: -9s;
 }
 
-yampi-section:has(> .s:not([data-tone], [data-custom])) + yampi-section > .s:not([data-tone], [data-custom], .s-hero) {
+yampi-section:has(> .s:not([data-tone], [data-custom], .s-hero:not([data-layout='split']))) + yampi-section > .s:not([data-tone], [data-custom], .s-hero) {
   padding-top: 0;
 }
 
