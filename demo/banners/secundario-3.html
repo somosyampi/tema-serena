@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Secundário 3 · Velas de soja</title>
+<link rel="stylesheet" href="banners.css">
+<style>
+  .principal {
+    inset: 0;
+  }
+
+  .principal img {
+    object-position: 50% 78%;
+  }
+
+  .principal::before {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(rgb(250 248 244 / 0.7), rgb(250 248 244 / 0) 48%);
+    content: '';
+  }
+
+  .texto {
+    top: 110px;
+    left: var(--margem);
+    right: var(--margem);
+    gap: 30px;
+  }
+</style>
+<body>
+  <div class="banner">
+    <div class="foto principal grao"><img src="fotos/candles-16.jpg" alt=""></div>
+    <div class="texto">
+      <p class="rotulo">Feitas à mão</p>
+      <h1>Velas de <em>soja</em></h1>
+      <p class="apoio">Pavio de algodão, até 40 horas de queima e aromas suaves.</p>
+      <div class="acoes">
+        <span class="botao">Escolher aroma</span>
+        <p class="preco"><small>A partir de</small>R$ 59,90</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

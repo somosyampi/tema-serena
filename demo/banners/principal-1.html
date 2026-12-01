@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Principal 1 · Lançamento do blend Noite Serena</title>
+<link rel="stylesheet" href="banners.css">
+<style>
+  :root {
+    --fundo: var(--noite);
+    --cor: var(--creme);
+    --destaque: var(--luar);
+    --cor-apoio: #c3cabd;
+    --botao-fundo: var(--luar);
+    --botao-cor: var(--noite);
+  }
+
+  .principal {
+    top: 0;
+    right: 0;
+    width: 1480px;
+    height: 1000px;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 38%);
+    mask-image: linear-gradient(90deg, transparent, #000 38%);
+  }
+
+  .principal img {
+    object-position: 50% 60%;
+    filter: saturate(0.85) brightness(0.92);
+  }
+
+  .rotulo::before {
+    display: none;
+  }
+
+  .lua {
+    width: 46px;
+    height: 46px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.3;
+  }
+
+  .texto {
+    top: 50%;
+    left: var(--margem);
+    width: 900px;
+    translate: 0 -50%;
+  }
+
+  @media (orientation: portrait) {
+    .principal {
+      top: 0;
+      right: 0;
+      width: 1080px;
+      height: 860px;
+      -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent);
+      mask-image: linear-gradient(180deg, #000 62%, transparent);
+    }
+
+    .texto {
+      top: auto;
+      right: var(--margem);
+      bottom: 96px;
+      width: auto;
+      gap: 30px;
+      translate: none;
+    }
+
+    .preco {
+      display: none;
+    }
+  }
+</style>
+<body>
+  <div class="banner">
+    <div class="foto principal grao"><img src="fotos/herbal-tea-cup-3.jpg" alt=""></div>
+    <div class="texto">
+      <p class="rotulo"><svg class="lua" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z" /></svg>Lançamento · Blend da noite</p>
+      <h1>Noite<br><em>Serena</em></h1>
+      <p class="apoio">Camomila, melissa e lavanda num chá para desacelerar e dormir melhor.</p>
+      <div class="acoes">
+        <span class="botao">Experimentar o blend</span>
+        <p class="preco"><small>Lata com 60 g</small>R$ 49,90</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
