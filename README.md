@@ -17,14 +17,20 @@ $ yampi theme push -m "Troca o título do banner"
 
 - Três estilos prontos, Sálvia, Areia e Noite, e configurações globais de cores, tipografia, botões, layout, cards
   de produto, formas das imagens, textura e animações.
-- Estilos para combinar: logo à esquerda ou no centro, menu no topo ou lateral, rodapé em colunas, centralizado ou
-  compacto, carrinho lateral ou flutuante, miniaturas das fotos ao lado ou abaixo e filtros na lateral ou num
-  painel. Os presets combinam esses estilos.
+- Estilos para combinar, que os presets juntam em estilos completos:
+  - cabeçalho clássico, centralizado ou mínimo, fixo ao rolar e transparente sobre o banner principal;
+  - menu do celular em gaveta ou em tela cheia;
+  - carrinho lateral, em janela no centro ou flutuante sob o ícone;
+  - rodapé em colunas, centralizado ou compacto;
+  - card de produto em cartão, editorial ou com o texto sobre a foto;
+  - fotos do produto com miniaturas ao lado, abaixo ou em pontos, e as informações em acordeão ou em abas;
+  - filtros na lateral, num painel ou numa barra no topo, e de 2 a 5 colunas de produtos.
 - Seções do nicho: rituais (o passo a passo com os produtos de cada etapa), bem-estar por intenção, kit ou
   assinatura em destaque e manifesto.
-- Banner principal, banners promocionais, carrossel de imagens, vitrine de coleção, produtos em destaque,
-  categorias, imagem com texto, texto, depoimentos com foto, perguntas frequentes, benefícios e vídeo. Cada uma
-  tem tom de fundo, espaço e cores próprios no editor.
+- Banner principal (texto e imagem, texto sobre a imagem ou só os banners, em slides), banners promocionais,
+  carrossel de imagens, vitrine de coleção, produtos em destaque, categorias (em círculos, cartões ou lista),
+  imagem com texto, texto, depoimentos com foto, perguntas frequentes, benefícios e vídeo. Cada uma tem tom de
+  fundo, espaço e cores próprios no editor.
 - Páginas de produto, vitrine, busca e conteúdo com o mesmo desenho, com filtros, ordenação e paginação em links.
 
 ## Estrutura
