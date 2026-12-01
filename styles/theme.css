@@ -325,7 +325,7 @@ button {
 
 .chips a {
   padding: 9px 18px;
-  border-radius: 999px;
+  border-radius: calc(var(--btn-radius, 40) * 1px);
   background: color-mix(in oklab, var(--ink) 6%, transparent);
   font-size: 0.875rem;
   transition:
@@ -768,6 +768,7 @@ a.art:hover img {
 
 .menu-open {
   grid-area: 1 / 1;
+  margin-left: -11px;
 }
 
 .logo {
@@ -936,7 +937,7 @@ a.art:hover img {
   align-items: center;
   height: 48px;
   padding: 0 4px 0 20px;
-  border-radius: 999px;
+  border-radius: calc(var(--btn-radius, 40) * 1px);
   background: color-mix(in oklab, var(--ink) 6%, var(--paper));
   transition: box-shadow 0.3s;
 }
@@ -2953,7 +2954,7 @@ a.art:hover img {
   gap: 6px;
   min-height: 44px;
   padding: 0 18px;
-  border-radius: 999px;
+  border-radius: calc(var(--btn-radius, 40) * 1px);
   box-shadow: inset 0 0 0 1px var(--line);
   font-size: 0.9375rem;
   list-style: none;
@@ -3170,7 +3171,7 @@ a[aria-current] .swatch {
   min-width: 44px;
   height: 44px;
   padding: 0 6px;
-  border-radius: 999px;
+  border-radius: calc(var(--btn-radius, 40) * 1px);
   font-variant-numeric: tabular-nums;
   transition: background-color 0.3s;
 }
@@ -3556,7 +3557,7 @@ button.gallery-main:enabled {
   min-width: 52px;
   height: 46px;
   padding: 0 18px;
-  border-radius: 999px;
+  border-radius: calc(var(--btn-radius, 40) * 1px);
   box-shadow: inset 0 0 0 1px var(--line);
   font-size: 0.9375rem;
   transition:
@@ -4660,7 +4661,7 @@ button.gallery-main:enabled {
 .footer-social a {
   display: inline-block;
   padding: 8px 16px;
-  border-radius: 999px;
+  border-radius: calc(var(--btn-radius, 40) * 1px);
   box-shadow: inset 0 0 0 1px var(--line);
   font-size: 0.875rem;
   transition: box-shadow 0.3s;
