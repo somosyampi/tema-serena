@@ -5,5 +5,19 @@
     "page"
   ],
   "static": true,
-  "settings": []
+  "settings": [
+    {
+      "id": "show_pages",
+      "type": "boolean",
+      "label": "Outras páginas ao lado",
+      "default": true,
+      "help": "A lista das páginas de atendimento da loja."
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título da lista",
+      "default": "Atendimento"
+    }
+  ]
 }
