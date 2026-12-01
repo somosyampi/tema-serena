@@ -2,7 +2,7 @@ import { RichText } from '@yampi/store-components/rich-text'
 import { Action, Section, Title, type Props } from '../../src/shared'
 
 export default function RichTextSection({ settings, store }: Props) {
-  if (!settings.title && !settings.eyebrow && !settings.text?.length) return null
+  if (!settings.title && !settings.eyebrow && !settings.text?.length && !settings.cta_label && !settings.cta2_label) return null
 
   return (
     <Section settings={settings} name="rich-text" data-align={settings.align} data-width={settings.width}>
