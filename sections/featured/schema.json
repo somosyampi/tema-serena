@@ -73,7 +73,8 @@
       "max": 4,
       "step": 1,
       "default": 4,
-      "group": "Layout"
+      "group": "Layout",
+      "help": "Com a imagem ao lado, ficam no máximo 2 por linha."
     },
     {
       "id": "tone",
