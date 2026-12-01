@@ -1,0 +1,47 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero"
+    },
+    {
+      "id": "intencoes",
+      "type": "intentions"
+    },
+    {
+      "id": "mais-amados",
+      "type": "shelf",
+      "settings": {
+        "eyebrow": "Favoritos da casa",
+        "title": "Os mais *amados*"
+      }
+    },
+    {
+      "id": "ritual",
+      "type": "rituals"
+    },
+    {
+      "id": "manifesto",
+      "type": "manifesto"
+    },
+    {
+      "id": "kit",
+      "type": "kit"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks",
+      "settings": {
+        "tone": "surface"
+      }
+    },
+    {
+      "id": "perguntas",
+      "type": "faq"
+    }
+  ]
+}

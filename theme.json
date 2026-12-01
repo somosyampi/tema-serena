@@ -1,0 +1,64 @@
+{
+  "name": "Serena",
+  "version": "1.0.1",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Um tema sereno para lojas de bem-estar, autocuidado, aromaterapia e chás. Formas orgânicas, cores de sálvia, areia e terracota e seções de rituais, intenções, kits e assinaturas. Três estilos prontos e muita personalização, pronto para o celular.",
+    "highlights": [
+      "Feito para lojas de bem-estar, aromaterapia, chás e autocuidado",
+      "Rituais passo a passo, com os produtos de cada etapa",
+      "Cartões por intenção, como dormir, relaxar e foco",
+      "Kit ou assinatura em destaque, com o preço e o que vem na caixa",
+      "Três estilos prontos: Sálvia, Areia e Noite",
+      "Cores, fontes, botões, cards e formas ajustáveis no editor",
+      "Cabeçalho, carrinho, card, galeria, filtros e rodapé em três estilos",
+      "Página de produto com variações, parcelas, Pix e avaliações"
+    ],
+    "changes": [
+      "As colunas dos produtos em destaque explicam que, com a imagem ao lado, ficam no máximo 2 por linha."
+    ],
+    "demo": "https://tema-serena.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner de formas orgânicas e os cartões por intenção"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com fotos, preço, variações e destaques"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com as subcategorias e a ordenação"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular"
+      },
+      {
+        "src": "catalogo/areia-computador.webp",
+        "alt": "Estilo Areia no computador, em terracota, com o cabeçalho centralizado e o menu embaixo do logo"
+      },
+      {
+        "src": "catalogo/noite-computador.webp",
+        "alt": "Estilo Noite no computador, escuro, com o cabeçalho mínimo e transparente sobre o banner"
+      }
+    ]
+  }
+}

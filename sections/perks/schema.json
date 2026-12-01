@@ -1,0 +1,328 @@
+{
+  "name": "Benefícios",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "groups": [
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "",
+      "group": "Conteúdo",
+      "help": "Cada linha é uma linha do título; *assim* destaca uma palavra."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Itens",
+      "max": 8,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "folha",
+              "label": "Folha / Natural",
+              "image": "/icons/folha.svg"
+            },
+            {
+              "value": "gota",
+              "label": "Gota / Hidratação",
+              "image": "/icons/gota.svg"
+            },
+            {
+              "value": "lua",
+              "label": "Lua / Sono",
+              "image": "/icons/lua.svg"
+            },
+            {
+              "value": "sol",
+              "label": "Sol / Energia",
+              "image": "/icons/sol.svg"
+            },
+            {
+              "value": "broto",
+              "label": "Broto / Crescimento",
+              "image": "/icons/broto.svg"
+            },
+            {
+              "value": "lotus",
+              "label": "Lótus / Equilíbrio",
+              "image": "/icons/lotus.svg"
+            },
+            {
+              "value": "onda",
+              "label": "Onda / Calma",
+              "image": "/icons/onda.svg"
+            },
+            {
+              "value": "montanha",
+              "label": "Montanha / Foco",
+              "image": "/icons/montanha.svg"
+            },
+            {
+              "value": "chama",
+              "label": "Chama / Aromas",
+              "image": "/icons/chama.svg"
+            },
+            {
+              "value": "xicara",
+              "label": "Xícara / Chás",
+              "image": "/icons/xicara.svg"
+            },
+            {
+              "value": "respiro",
+              "label": "Vento / Respiração",
+              "image": "/icons/respiro.svg"
+            },
+            {
+              "value": "brilho",
+              "label": "Brilho / Autocuidado",
+              "image": "/icons/brilho.svg"
+            },
+            {
+              "value": "coracao",
+              "label": "Coração / Cuidado",
+              "image": "/icons/coracao.svg"
+            },
+            {
+              "value": "entrega",
+              "label": "Frete / Entrega",
+              "image": "/icons/entrega.svg"
+            },
+            {
+              "value": "cartao",
+              "label": "Cartão / Parcelas",
+              "image": "/icons/cartao.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix / Desconto",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "cadeado",
+              "label": "Segurança",
+              "image": "/icons/cadeado.svg"
+            },
+            {
+              "value": "troca",
+              "label": "Troca / Devolução",
+              "image": "/icons/troca.svg"
+            },
+            {
+              "value": "presente",
+              "label": "Presente / Brinde",
+              "image": "/icons/presente.svg"
+            },
+            {
+              "value": "conversa",
+              "label": "Atendimento",
+              "image": "/icons/conversa.svg"
+            },
+            {
+              "value": "relogio",
+              "label": "Prazo / Tempo",
+              "image": "/icons/relogio.svg"
+            }
+          ],
+          "default": "folha",
+          "display": "images"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "folha",
+          "title": "Escolhidos com cuidado",
+          "text": "Produtos selecionados para o seu bem-estar."
+        },
+        {
+          "icon": "entrega",
+          "title": "Entrega para todo o Brasil",
+          "text": "Embalados com carinho até a sua casa."
+        },
+        {
+          "icon": "cartao",
+          "title": "Parcele suas compras",
+          "text": "No cartão de crédito, com segurança."
+        },
+        {
+          "icon": "conversa",
+          "title": "Atendimento atencioso",
+          "text": "Fale com a gente sempre que precisar."
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "columns",
+          "label": "Colunas"
+        },
+        {
+          "value": "strip",
+          "label": "Faixa"
+        }
+      ],
+      "default": "columns",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Itens por linha no computador",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 4,
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "options": [
+        {
+          "value": "center",
+          "label": "Centro"
+        },
+        {
+          "value": "left",
+          "label": "Esquerda"
+        }
+      ],
+      "default": "center",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "icon_style",
+      "type": "select",
+      "label": "Ícones",
+      "options": [
+        {
+          "value": "circle",
+          "label": "Em círculo"
+        },
+        {
+          "value": "plain",
+          "label": "Só o traço"
+        }
+      ],
+      "default": "circle",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "icon_color",
+      "type": "color",
+      "label": "Cor dos ícones",
+      "group": "Estilo",
+      "help": "Vazio, segue a cor de destaque."
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "default",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    }
+  ]
+}

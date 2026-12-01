@@ -1,0 +1,381 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Texto e imagem"
+        },
+        {
+          "value": "overlay",
+          "label": "Texto sobre a imagem"
+        },
+        {
+          "value": "art",
+          "label": "Só o banner"
+        }
+      ],
+      "default": "split",
+      "display": "buttons",
+      "help": "Em Só o banner, a arte já traz o texto, e mais de um banner vira carrossel."
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagens",
+      "max": 6,
+      "help": "Em Texto e imagem, a segunda aparece num círculo menor."
+    },
+    {
+      "id": "icon",
+      "type": "select",
+      "label": "Símbolo sem imagem",
+      "options": [
+        {
+          "value": "folha",
+          "label": "Folha / Natural",
+          "image": "/icons/folha.svg"
+        },
+        {
+          "value": "gota",
+          "label": "Gota / Hidratação",
+          "image": "/icons/gota.svg"
+        },
+        {
+          "value": "lua",
+          "label": "Lua / Sono",
+          "image": "/icons/lua.svg"
+        },
+        {
+          "value": "sol",
+          "label": "Sol / Energia",
+          "image": "/icons/sol.svg"
+        },
+        {
+          "value": "broto",
+          "label": "Broto / Crescimento",
+          "image": "/icons/broto.svg"
+        },
+        {
+          "value": "lotus",
+          "label": "Lótus / Equilíbrio",
+          "image": "/icons/lotus.svg"
+        },
+        {
+          "value": "onda",
+          "label": "Onda / Calma",
+          "image": "/icons/onda.svg"
+        },
+        {
+          "value": "montanha",
+          "label": "Montanha / Foco",
+          "image": "/icons/montanha.svg"
+        },
+        {
+          "value": "chama",
+          "label": "Chama / Aromas",
+          "image": "/icons/chama.svg"
+        },
+        {
+          "value": "xicara",
+          "label": "Xícara / Chás",
+          "image": "/icons/xicara.svg"
+        },
+        {
+          "value": "respiro",
+          "label": "Vento / Respiração",
+          "image": "/icons/respiro.svg"
+        },
+        {
+          "value": "brilho",
+          "label": "Brilho / Autocuidado",
+          "image": "/icons/brilho.svg"
+        },
+        {
+          "value": "coracao",
+          "label": "Coração / Cuidado",
+          "image": "/icons/coracao.svg"
+        },
+        {
+          "value": "entrega",
+          "label": "Frete / Entrega",
+          "image": "/icons/entrega.svg"
+        },
+        {
+          "value": "cartao",
+          "label": "Cartão / Parcelas",
+          "image": "/icons/cartao.svg"
+        },
+        {
+          "value": "pix",
+          "label": "Pix / Desconto",
+          "image": "/icons/pix.svg"
+        },
+        {
+          "value": "cadeado",
+          "label": "Segurança",
+          "image": "/icons/cadeado.svg"
+        },
+        {
+          "value": "troca",
+          "label": "Troca / Devolução",
+          "image": "/icons/troca.svg"
+        },
+        {
+          "value": "presente",
+          "label": "Presente / Brinde",
+          "image": "/icons/presente.svg"
+        },
+        {
+          "value": "conversa",
+          "label": "Atendimento",
+          "image": "/icons/conversa.svg"
+        },
+        {
+          "value": "relogio",
+          "label": "Prazo / Tempo",
+          "image": "/icons/relogio.svg"
+        }
+      ],
+      "default": "lotus",
+      "display": "images",
+      "help": "Aparece no lugar da foto enquanto ela não for escolhida.",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Bem-estar todos os dias",
+      "group": "Conteúdo",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "default": "Desacelere.\nO cuidado *começa*\nem você.",
+      "group": "Conteúdo",
+      "help": "Cada linha é uma linha do título; *assim* destaca uma palavra.",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Óleos, chás e rituais para dormir melhor, respirar fundo e voltar para o seu ritmo.",
+      "group": "Conteúdo",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão principal: texto",
+      "default": "Conhecer a loja",
+      "group": "Conteúdo",
+      "help": "Vazio, o botão não aparece.",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Botão principal: link",
+      "default": "/",
+      "group": "Conteúdo",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Botão secundário: texto",
+      "default": "",
+      "group": "Conteúdo",
+      "help": "Vazio, o botão não aparece.",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Botão secundário: link",
+      "default": "/",
+      "group": "Conteúdo",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à esquerda",
+      "default": false,
+      "group": "Layout",
+      "visible_if": {
+        "layout": "split"
+      }
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do texto",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons",
+      "group": "Layout",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automática"
+        },
+        {
+          "value": "tall",
+          "label": "Alta"
+        },
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        }
+      ],
+      "default": "auto",
+      "display": "buttons",
+      "group": "Layout",
+      "visible_if": {
+        "layout": [
+          "split",
+          "overlay"
+        ]
+      }
+    },
+    {
+      "id": "tone",
+      "type": "select",
+      "label": "Tom",
+      "options": [
+        {
+          "value": "default",
+          "label": "Fundo da página"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "soft",
+          "label": "Destaque suave"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "inverse",
+          "label": "Invertido"
+        }
+      ],
+      "default": "default",
+      "group": "Estilo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "background_color",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo",
+      "help": "Vazio, segue o tom."
+    }
+  ]
+}

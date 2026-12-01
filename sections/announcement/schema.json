@@ -1,0 +1,29 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "messages",
+      "type": "textarea",
+      "label": "Mensagens",
+      "help": "Uma por linha, até três: elas se alternam devagar. Vazio, mostra as condições de pagamento da loja.",
+      "placeholder": "Frete grátis acima de R$ 199"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link"
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "name": "Produto",
+  "icon": "shirt",
+  "pages": [
+    "product"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_brand",
+      "type": "boolean",
+      "label": "Marca",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_ratings",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_warranty",
+      "type": "boolean",
+      "label": "Garantia",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "add_label",
+      "type": "text",
+      "label": "Texto do botão de compra",
+      "default": "Adicionar à sacola",
+      "group": "Compra",
+      "placeholder": "Adicionar à sacola"
+    },
+    {
+      "id": "low_stock",
+      "type": "number",
+      "label": "Aviso de estoque baixo",
+      "group": "Compra",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 5,
+      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga o aviso."
+    },
+    {
+      "id": "highlights",
+      "type": "list",
+      "label": "Destaques",
+      "group": "Compra",
+      "max": 6,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "folha",
+              "label": "Folha / Natural",
+              "image": "/icons/folha.svg"
+            },
+            {
+              "value": "gota",
+              "label": "Gota / Hidratação",
+              "image": "/icons/gota.svg"
+            },
+            {
+              "value": "lua",
+              "label": "Lua / Sono",
+              "image": "/icons/lua.svg"
+            },
+            {
+              "value": "sol",
+              "label": "Sol / Energia",
+              "image": "/icons/sol.svg"
+            },
+            {
+              "value": "broto",
+              "label": "Broto / Crescimento",
+              "image": "/icons/broto.svg"
+            },
+            {
+              "value": "lotus",
+              "label": "Lótus / Equilíbrio",
+              "image": "/icons/lotus.svg"
+            },
+            {
+              "value": "onda",
+              "label": "Onda / Calma",
+              "image": "/icons/onda.svg"
+            },
+            {
+              "value": "montanha",
+              "label": "Montanha / Foco",
+              "image": "/icons/montanha.svg"
+            },
+            {
+              "value": "chama",
+              "label": "Chama / Aromas",
+              "image": "/icons/chama.svg"
+            },
+            {
+              "value": "xicara",
+              "label": "Xícara / Chás",
+              "image": "/icons/xicara.svg"
+            },
+            {
+              "value": "respiro",
+              "label": "Vento / Respiração",
+              "image": "/icons/respiro.svg"
+            },
+            {
+              "value": "brilho",
+              "label": "Brilho / Autocuidado",
+              "image": "/icons/brilho.svg"
+            },
+            {
+              "value": "coracao",
+              "label": "Coração / Cuidado",
+              "image": "/icons/coracao.svg"
+            },
+            {
+              "value": "entrega",
+              "label": "Frete / Entrega",
+              "image": "/icons/entrega.svg"
+            },
+            {
+              "value": "cartao",
+              "label": "Cartão / Parcelas",
+              "image": "/icons/cartao.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix / Desconto",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "cadeado",
+              "label": "Segurança",
+              "image": "/icons/cadeado.svg"
+            },
+            {
+              "value": "troca",
+              "label": "Troca / Devolução",
+              "image": "/icons/troca.svg"
+            },
+            {
+              "value": "presente",
+              "label": "Presente / Brinde",
+              "image": "/icons/presente.svg"
+            },
+            {
+              "value": "conversa",
+              "label": "Atendimento",
+              "image": "/icons/conversa.svg"
+            },
+            {
+              "value": "relogio",
+              "label": "Prazo / Tempo",
+              "image": "/icons/relogio.svg"
+            }
+          ],
+          "default": "folha",
+          "display": "images"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "entrega",
+          "text": "Frete e prazo calculados pelo seu CEP"
+        },
+        {
+          "icon": "cadeado",
+          "text": "Compra segura"
+        },
+        {
+          "icon": "cartao",
+          "text": "Parcele no cartão de crédito"
+        }
+      ],
+      "help": "Linhas curtas com ícone, logo abaixo do botão de compra."
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits",
+      "default": true,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "show_video",
+      "type": "boolean",
+      "label": "Vídeo do produto",
+      "default": true,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "description_title",
+      "type": "text",
+      "label": "Título da descrição",
+      "default": "Descrição",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "description_open",
+      "type": "boolean",
+      "label": "Descrição aberta",
+      "default": true,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "show_specifications",
+      "type": "boolean",
+      "label": "Detalhes",
+      "default": true,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "specifications_title",
+      "type": "text",
+      "label": "Título dos detalhes",
+      "default": "Modo de uso e detalhes",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "show_shipping",
+      "type": "boolean",
+      "label": "Entrega e trocas",
+      "default": true,
+      "group": "Conteúdo"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "border",
+      "type": "boolean",
+      "label": "Linha abaixo do cabeçalho",
+      "default": false,
+      "group": "Layout",
+      "help": "O estilo do cabeçalho, fixar ao rolar e o fundo transparente ficam nas configurações do tema, em Estilos."
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "default": true,
+      "group": "Menu"
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Links extras",
+      "group": "Menu",
+      "max": 6,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "help": "Depois das categorias, como Sobre nós ou Blog."
+    },
+    {
+      "id": "search",
+      "type": "boolean",
+      "label": "Busca",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_style",
+      "type": "select",
+      "label": "Formato",
+      "options": [
+        {
+          "value": "field",
+          "label": "Campo aberto"
+        },
+        {
+          "value": "icon",
+          "label": "Só o ícone"
+        }
+      ],
+      "default": "field",
+      "display": "buttons",
+      "group": "Busca",
+      "help": "No celular, a busca abre num painel."
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "default": "O que você procura?",
+      "group": "Busca"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao clicar no campo",
+      "default": true,
+      "group": "Busca"
+    }
+  ]
+}

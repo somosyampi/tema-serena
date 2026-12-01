@@ -1,0 +1,29 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "combos",
+      "type": "product-combos"
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks",
+      "settings": {
+        "layout": "strip",
+        "tone": "surface",
+        "padding": "s"
+      }
+    }
+  ]
+}
