@@ -72,7 +72,71 @@
       "label": "Filtros",
       "default": true,
       "group": "Filtros",
-      "help": "Onde eles aparecem (na lateral ou num painel) fica nas configurações do tema, em Vitrine."
+      "help": "Eles vêm do cadastro dos produtos da loja: a marca, as categorias e os filtros de cada produto, como aroma e tamanho. Onde aparecem (na lateral, num painel ou numa barra no topo) fica nas configurações do tema, em Estilos."
+    },
+    {
+      "id": "filters_open",
+      "type": "select",
+      "label": "Grupos abertos",
+      "group": "Filtros",
+      "visible_if": {
+        "show_filters": true
+      },
+      "options": [
+        {
+          "value": "all",
+          "label": "Todos"
+        },
+        {
+          "value": "3",
+          "label": "Os 3 primeiros"
+        },
+        {
+          "value": "2",
+          "label": "Os 2 primeiros"
+        },
+        {
+          "value": "1",
+          "label": "O primeiro"
+        },
+        {
+          "value": "0",
+          "label": "Nenhum"
+        }
+      ],
+      "default": "all",
+      "help": "Os outros grupos começam fechados. Não vale para a barra no topo, que mostra todos os grupos."
+    },
+    {
+      "id": "filters_exclusive",
+      "type": "boolean",
+      "label": "Um grupo aberto por vez",
+      "group": "Filtros",
+      "visible_if": {
+        "show_filters": true
+      },
+      "default": false,
+      "help": "Abrir um grupo fecha o que estava aberto. Não vale para a barra no topo."
+    },
+    {
+      "id": "filter_brands",
+      "type": "boolean",
+      "label": "Filtro de marca",
+      "group": "Filtros",
+      "visible_if": {
+        "show_filters": true
+      },
+      "default": true
+    },
+    {
+      "id": "filter_categories",
+      "type": "boolean",
+      "label": "Filtro de categorias",
+      "group": "Filtros",
+      "visible_if": {
+        "show_filters": true
+      },
+      "default": true
     },
     {
       "id": "sort_best_sellers",
