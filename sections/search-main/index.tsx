@@ -1,11 +1,12 @@
-import { Catalog, Popular } from '../../src/listing'
+import { Popular } from '@yampi/store-components/popular'
+import { Catalog } from '../../src/listing'
 import type { Props } from '../../src/shared'
 
 export default function SearchMain({ settings, store, model }: Props) {
   const term = model.page === 'listing' ? (model.listing.extra?.q ?? '') : ''
   const fill = (text: string | null) => (text ?? '').replaceAll('{busca}', () => term)
   const terms = model.page === 'search-empty' ? model.popular : model.page === 'listing' ? model.listing.popular : undefined
-  const popular = settings.show_popular && terms?.length ? <Popular title={settings.popular_title} terms={terms} /> : null
+  const popular = settings.show_popular && <Popular title={settings.popular_title} terms={terms ?? []} />
 
   if (model.page === 'search-empty')
     return (

@@ -1055,6 +1055,7 @@ a.art:hover img {
   max-width: none;
   margin: 0;
   padding: 18px var(--gutter) 26px;
+  overflow: visible;
   border: 0;
   border-radius: 0 0 28px 28px;
   background: var(--c-bg);
@@ -3842,6 +3843,10 @@ button.gallery-main:enabled {
   color: color-mix(in oklab, var(--accent) 80%, var(--ink));
 }
 
+.cashback-from {
+  color: var(--muted);
+}
+
 .stock-low {
   margin-top: 18px;
   color: color-mix(in oklab, var(--c-sale) 85%, var(--ink));
@@ -3932,11 +3937,13 @@ button.gallery-main:enabled {
   cursor: not-allowed;
 }
 
-.tiers {
+.tiers,
+.spend-tiers {
   margin-top: 24px;
 }
 
-.tiers-title {
+.tiers-title,
+.spend-tiers-title {
   width: fit-content;
   margin-bottom: 10px;
   padding: 6px 12px;
@@ -3945,9 +3952,25 @@ button.gallery-main:enabled {
   color: var(--on-accent);
 }
 
-.tiers ul {
+.spend-tiers-note {
+  margin: -2px 0 10px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.tiers ul,
+.spend-tiers ul {
   display: grid;
   gap: 8px;
+}
+
+.spend-tiers li {
+  padding: 12px 18px;
+  border-radius: 18px;
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 0.9375rem;
+  line-height: 1.35;
 }
 
 .tiers button {
@@ -3973,6 +3996,26 @@ button.gallery-main:enabled {
 .tiers button > :last-child,
 .kit-total strong {
   font-weight: 600;
+}
+
+[data-tiers='cards'] :is(.tiers, .spend-tiers) ul {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+[data-tiers='cards'] .spend-tiers li {
+  display: grid;
+  place-items: center;
+  padding: 16px 10px;
+  text-align: center;
+}
+
+[data-tiers='cards'] .tiers button {
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  height: 100%;
+  padding: 16px 10px;
+  text-align: center;
 }
 
 .customizations {
@@ -4224,6 +4267,16 @@ button.gallery-main:enabled {
   width: 100%;
 }
 
+[data-kits='list'] .kit {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+}
+
+[data-kits='list'] .pick-media {
+  background: var(--surface);
+}
+
 @keyframes buy-in {
   from {
     visibility: hidden;
@@ -4324,6 +4377,22 @@ button.gallery-main:enabled {
 
 .combo + .combo {
   margin-top: 16px;
+}
+
+[data-combos='plain'] .combo {
+  padding-inline: 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+}
+
+[data-combos='plain'] .combo + .combo {
+  margin-top: 0;
+  border-top: 0;
+}
+
+[data-combos='plain'] .combo-media {
+  background: var(--surface);
 }
 
 .combo-items {

@@ -71,7 +71,11 @@ export function Catalog({ store, listing, settings, globals, empty, after }: Pro
   const siblings = settings.show_subcategories ? (parent?.children?.data ?? []) : []
   const href = (next: ListingState) => listingHref(listing.base, next, listing.extra)
   const sorts = ORDER.filter((sort) => settings[`sort_${sort}`])
-  const facets = settings.show_filters === false ? [] : listing.facets
+  const top = globals.filters_style === 'top'
+  const facets =
+    settings.show_filters === false
+      ? []
+      : listing.facets.filter(({ param }) => (settings.filter_brands || !param.startsWith('brand')) && (settings.filter_categories || !param.startsWith('categor')))
   const filtering = Object.values(state.filters ?? {}).flat().length
   const count = plural('{count} produto', '{count} produtos', listing.total)
 
@@ -122,7 +126,16 @@ export function Catalog({ store, listing, settings, globals, empty, after }: Pro
       )}
 
       <div className="listing-body">
-        <Filters facets={facets} state={state} base={listing.base} extra={listing.extra} total={listing.total} labels={FILTER_LABELS} />
+        <Filters
+          facets={facets}
+          state={state}
+          base={listing.base}
+          extra={listing.extra}
+          total={listing.total}
+          open={top || settings.filters_open === 'all' ? undefined : Number(settings.filters_open)}
+          exclusive={!top && settings.filters_exclusive}
+          labels={FILTER_LABELS}
+        />
         <div className="listing-results">
           {listing.products.length > 0 ? (
             <Grid products={listing.products} settings={globals} columns={settings.columns} mobile={settings.columns_mobile} eager={4} />
@@ -141,20 +154,5 @@ export function Catalog({ store, listing, settings, globals, empty, after }: Pro
       {settings.show_description && listing.description && state.page === 1 && <section className="prose listing-about" dangerouslySetInnerHTML={{ __html: prose(listing.description, 2) }} />}
       {after}
     </div>
-  )
-}
-
-export function Popular({ title, terms }: { title: string | null; terms: string[] }) {
-  return (
-    <nav className="popular" aria-label={title || 'Os mais buscados'}>
-      {title && <p className="eyebrow">{title}</p>}
-      <div className="chips">
-        {terms.map((term) => (
-          <a key={term} href={`/busca?q=${encodeURIComponent(term)}`}>
-            {term}
-          </a>
-        ))}
-      </div>
-    </nav>
   )
 }

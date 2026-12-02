@@ -1,6 +1,6 @@
 {
   "name": "Serena",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,10 @@
       "Página de produto com variações, parcelas, Pix e avaliações"
     ],
     "changes": [
-      "As colunas dos produtos em destaque explicam que, com a imagem ao lado, ficam no máximo 2 por linha."
+      "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável",
+      "Filtros com quantos grupos começam abertos, um aberto por vez e os filtros de marca e de categorias para ligar e desligar",
+      "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo",
+      "Desconto por quantidade e kits com título e estilo, compre junto com estilo e o desconto pelo valor da compra com título e nota"
     ],
     "demo": "https://tema-serena.yampi-store.com",
     "images": [
