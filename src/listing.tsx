@@ -143,18 +143,3 @@ export function Catalog({ store, listing, settings, globals, empty, after }: Pro
     </div>
   )
 }
-
-export function Popular({ title, terms }: { title: string | null; terms: string[] }) {
-  return (
-    <nav className="popular" aria-label={title || 'Os mais buscados'}>
-      {title && <p className="eyebrow">{title}</p>}
-      <div className="chips">
-        {terms.map((term) => (
-          <a key={term} href={`/busca?q=${encodeURIComponent(term)}`}>
-            {term}
-          </a>
-        ))}
-      </div>
-    </nav>
-  )
-}
