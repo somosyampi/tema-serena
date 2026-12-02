@@ -57,6 +57,33 @@ uso; este arquivo, como trabalhar no tema.
     uma opção do `select` dela no grupo Estilos do `config/settings_schema.json`. O valor chega ao HTML como
     `data-*` e o CSS desenha cada estilo pelo atributo. Cada preset escolhe um estilo de cada parte.
 
+## Estilo do tema
+
+- **Segmento:** bem-estar e autocuidado: aromaterapia, chás, velas, óleos, kits e assinaturas.
+- **Tom:** calmo e sem pressa, de natureza e de ritual. Os textos convidam em vez de empurrar ("Desacelere. O
+  cuidado *começa* em você.", "Para completar o ritual") e falam de intenção: dormir, relaxar, foco. A palavra
+  do título entre `*asteriscos*` sai em itálico, na cor do acento.
+- **Tipografia:** Fraunces nos títulos, na versão suave e no peso 350, uma serifa macia e leve; Karla no texto,
+  sem serifa e de traço simples, com folga (165%). A Lora é a outra serifada, a do preset Areia. Rótulos em
+  maiúsculas espaçadas; botões em letra normal.
+- **Cores:** sálvia, areia e terracota: `--paper` e `--surface` em areia, `--ink` verde-musgo escuro, `--accent`
+  sálvia, `--c-sale` terracota, e o aviso e o rodapé em verde-floresta. Cada seção escolhe o tom do fundo
+  (página, superfície, destaque suave, destaque ou invertido); os cartões de intenção têm tintas próprias.
+- **Formas e ritmo:** formas orgânicas: as fotos saem em bolha (`--organic`, ou arco, círculo, cantos suaves e
+  retas em `shape`), os cantos têm 24px e o botão, 40px. Atrás das seções, manchas orgânicas na opacidade de
+  `texture` "respiram" devagar (`breathe`, de 14 a 24s). Muito espaço: seções de 56 a 116px vezes `spacing`.
+- **Variações:** cabeçalho clássico, centralizado ou mínimo; carrinho lateral, em janela ou flutuante; rodapé em
+  colunas, centralizado ou compacto; card em cartão, editorial ou com o texto sobre a foto; galeria com
+  miniaturas ao lado, abaixo ou em pontos; filtros na lateral, num painel ou numa barra; banner principal com
+  texto e imagem, texto sobre a imagem ou só os banners; categorias em círculos, cartões ou lista.
+- **Presets:** Sálvia (o padrão), Areia (terracota e areia quente, Lora, botão de 6px em maiúsculas, foto em
+  arco, card editorial centrado, cabeçalho centralizado) e Noite (verde quase preto com sálvia clara, Fraunces
+  300, botão de contorno, foto em círculo, card sobre a foto, mais textura e cabeçalho mínimo e transparente).
+- **Fotos:** natureza e objetos de ritual em luz natural e suave: folhas, ervas, xícara com vapor, vela, frasco
+  âmbar, pedra, linho. Mãos podem aparecer; rosto identificável e logo, não.
+- **Evite:** cor viva, preto puro, canto reto e grade rígida no padrão; animação rápida; urgência (contador,
+  "corra", "últimas unidades") e promessa de cura ou efeito terapêutico.
+
 ## Antes de dar por pronto
 
 - `npm run build`: valida o contrato e compila.
