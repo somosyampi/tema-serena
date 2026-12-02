@@ -3843,6 +3843,10 @@ button.gallery-main:enabled {
   color: color-mix(in oklab, var(--accent) 80%, var(--ink));
 }
 
+.cashback-from {
+  color: var(--muted);
+}
+
 .stock-low {
   margin-top: 18px;
   color: color-mix(in oklab, var(--c-sale) 85%, var(--ink));
