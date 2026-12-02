@@ -50,8 +50,8 @@ uso; este arquivo, como trabalhar no tema.
    dado não aparece.
 9. **Ícone novo** entra em `src/icons.tsx` e ganha o SVG com os mesmos traços em `public/icons/`, que é a imagem
    da opção no editor.
-10. **Fonte nova** entra só em woff2, nos subconjuntos latin e latin-ext, com o hash no nome do arquivo (o
-    `_headers` as guarda por um ano), a `@font-face` no `styles/fonts.css`, a de reserva com as métricas e a
+10. **Fonte nova** entra só em woff2, nos subconjuntos latin e latin-ext, com o hash no nome do arquivo, a
+    `@font-face` no `styles/fonts.css`, a de reserva com as métricas e a
     entrada no pré-carregamento do `src/index.tsx`.
 11. **Estilo novo de uma parte** (cabeçalho, carrinho, rodapé, card, galeria, informações do produto, filtros) é
     uma opção do `select` dela no grupo Estilos do `config/settings_schema.json`. O valor chega ao HTML como
