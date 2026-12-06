@@ -22,6 +22,8 @@ export const ICONS: Record<string, { label: string; paths: string[] }> = {
   presente: { label: 'Presente / Brinde', paths: ['M3.5 9.5h17v3.5h-17Z', 'M5 13v7h14v-7', 'M12 9.5V20', 'M12 9.5C10.6 6.4 7 5.9 7 7.8S10.3 9.5 12 9.5Zm0 0c1.4-3.1 5-3.6 5-1.7S13.7 9.5 12 9.5Z'] },
   conversa: { label: 'Atendimento', paths: ['M4 5h16v10.5h-8.5L7 19.5v-4H4Z', 'M8 9.5h8M8 12h5'] },
   relogio: { label: 'Prazo / Tempo', paths: [circle(12, 12, 8.5), 'M12 7.5V12l3 2'] },
+  escudo: { label: 'Garantia', paths: ['M12 3.5 19 6v5.6c0 4.2-2.9 7.6-7 8.9-4.1-1.3-7-4.7-7-8.9V6l7-2.5Z', 'm9 12 2 2 4-4'] },
+  confirmado: { label: 'Confirmado', paths: ['m5 12.5 4.5 4.5L19 7.5'] },
 }
 
 export function Icon({ name, className = 'icon' }: { name: string | null | undefined; className?: string }) {

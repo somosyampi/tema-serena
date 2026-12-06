@@ -10,9 +10,9 @@ import { Video } from '@yampi/store-components/video'
 import { Icon } from '../../src/icons'
 import type { Props, Settings } from '../../src/shared'
 
-const PHOTO_SIZES = '(min-width: 990px) 44vw, 92vw'
-const THUMB = { width: 72, height: 90 }
-const KIT_LABELS = { add: 'Adicionar kit à sacola' }
+export const PHOTO_SIZES = '(min-width: 990px) 44vw, 92vw'
+export const THUMB = { width: 72, height: 90 }
+export const KIT_LABELS = { add: 'Adicionar kit à sacola' }
 
 const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
 
