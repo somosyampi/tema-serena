@@ -80,7 +80,7 @@ export function Catalog({ store, listing, settings, globals, empty, after }: Pro
   const count = plural('{count} produto', '{count} produtos', listing.total)
 
   return (
-    <div className="s s-listing" data-filters={globals.filters_style} data-align={settings.title_align}>
+    <div data-yampi-listing="" className="s s-listing" data-filters={globals.filters_style} data-align={settings.title_align}>
       <header className="listing-head">
         {settings.show_breadcrumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={listing.title} siteUrl={listing.siteUrl} />}
         <h1>{listing.title}</h1>
