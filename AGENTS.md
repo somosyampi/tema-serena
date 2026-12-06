@@ -58,6 +58,28 @@ uso; este arquivo, como trabalhar no tema.
     uma opção do `select` dela no grupo Estilos do `config/settings_schema.json`. O valor chega ao HTML como
     `data-*` e o CSS desenha cada estilo pelo atributo. Cada preset escolhe um estilo de cada parte.
 
+## Landing pages
+
+A landing page é a página de venda de um produto, em `/pages/{slug}`. O documento dela é da loja, e o tema só a
+desenha.
+
+- `templates/landing.json`: a composição com que uma landing page nova começa (contagem regressiva, compra,
+  garantias, imagem e texto, avaliações e perguntas frequentes), sem seção fixa.
+- `sections/kit-*/`: as 8 seções do kit de conversão (`kit-offer`, `kit-countdown`, `kit-visitors`,
+  `kit-combos`, `kit-reviews`, `kit-guarantees`, `kit-faq` e `kit-story`). Cada uma desenha só com
+  `model.page === 'landing'` e leva só o `index.tsx`: o schema vem do núcleo, e o build recusa o tema se faltar
+  alguma.
+- A compra (`LandingOffer`), a contagem regressiva (`LandingCountdown`) e as pessoas na loja (`LandingVisitors`)
+  são ilhas registradas no `src/client.tsx`. A compra recebe só os campos do produto que usa e aproveita o
+  invólucro e o tamanho das fotos da página de produto (`sections/product-main/`). O botão do kit diz "Adicionar
+  kit à sacola" (`addKit`, `KIT_LABELS`, da página de produto), com a palavra "sacola" do tema.
+- O CSS das classes `landing-*` fica no fim do `styles/theme.css`, com os tokens do tema. Os ícones `escudo` e
+  `confirmado` das garantias estão no `src/icons.tsx`.
+- Têm `landing` em `pages` as seções de conteúdo que só leem os próprios campos: `banners`, `carousel`, `faq`,
+  `image-text`, `intentions`, `manifesto`, `perks`, `rich-text`, `rituals`, `testimonials` e `video`. As outras
+  (`categories`, `featured`, `kit` e `shelf`) ficaram de fora: listam outros produtos, levam para outras páginas
+  da loja ou servem só à página inicial.
+
 ## Estilo do tema
 
 - **Segmento:** bem-estar e autocuidado: aromaterapia, chás, velas, óleos, kits e assinaturas.
