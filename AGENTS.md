@@ -94,6 +94,20 @@ desenha.
 - Depois da troca, o `src/client.tsx` monta as ilhas da área nova (evento `yampi:listing`) e solta as que saíram
   da página.
 
+## Largura e página de produto
+
+- A configuração global "Largura da página" (`page_layout`) escolhe entre a página contida e a tela cheia. Na
+  tela cheia, o `<main>` leva `data-width="full"`, a `--max` vira `100vw` e o bloco do fim do `styles/theme.css`
+  leva os banners até a borda, dá à vitrine de 4 a 6 colunas e aumenta a galeria do produto; o texto longo
+  (`.prose`) fica em 72ch.
+- A descrição e os detalhes do produto têm dois layouts, no campo "Descrição e detalhes" (`info_layout`) da
+  seção do produto: em história, o padrão, com a descrição abaixo do produto em blocos que alternam o texto,
+  dividido nos parágrafos, e as fotos do produto a partir da segunda, e os detalhes no fim (com uma foto só,
+  fica o texto), e acordeão ou abas, como na configuração global.
+- Os detalhes passam pelo `Specs` do store-components: as linhas "nome: valor" e as tabelas de duas colunas
+  viram uma lista de pares (`dl.specs`), e o resto fica como texto. O tema não inventa campos de produto:
+  medidas e cuidados só aparecem quando o lojista os escreve nas especificações.
+
 ## Estilo do tema
 
 - **Segmento:** bem-estar e autocuidado: aromaterapia, chás, velas, óleos, kits e assinaturas.

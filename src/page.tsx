@@ -74,7 +74,7 @@ export function Page({ model }: { model: Model }) {
       </a>
       <CartProvider checkout={store.checkout} labels={CART_LABELS} {...cartOptions(settings, store.base_url)}>
         <Sections model={model} sections={model.groups?.header ?? []} group="header" />
-        <main id="conteudo" data-page={model.page}>
+        <main id="conteudo" data-width={model.settings.page_layout === 'full' ? 'full' : undefined} data-page={model.page}>
           {model.page === 'home' && <h1 className="sr-only">{store.name}</h1>}
           {model.page === 'not-found' ? <NotFound /> : <Sections model={model} />}
         </main>

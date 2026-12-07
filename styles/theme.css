@@ -5657,3 +5657,131 @@ yampi-section:not(:first-child) .landing-countdown {
     opacity: 0.45;
   }
 }
+
+:root:has(main[data-width='full']) {
+  --max: 100vw;
+}
+
+main[data-width='full'] .prose {
+  max-width: 72ch;
+}
+
+@media (min-width: 900px) {
+  main[data-width='full'] .product {
+    grid-template-columns: minmax(0, 1.4fr) minmax(360px, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  main[data-width='full'] [data-yampi-listing] .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1600px) {
+  main[data-width='full'] [data-yampi-listing] .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1900px) {
+  main[data-width='full'] [data-yampi-listing] .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+main[data-width='full'] .s-banners {
+  padding-inline: 0;
+}
+
+main[data-width='full'] .banner-grid :is(.art, .media, img) {
+  border-radius: 0;
+}
+
+.product-story {
+  display: grid;
+  gap: clamp(40px, 6vw, 96px);
+  margin-top: var(--pad);
+}
+
+.story-chapter {
+  display: grid;
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+}
+
+.story-photo {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 420px);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--organic);
+  background: var(--surface);
+}
+
+.story-photo img {
+  object-fit: cover;
+}
+
+.story-chapter .prose {
+  max-width: 52ch;
+  font: 400 calc(var(--h2) * 0.42) / 1.6 var(--display);
+  line-height: 1.8;
+}
+
+.story-chapter:not(:has(.story-photo)) .prose {
+  margin-inline: auto;
+}
+
+.story-specs {
+  width: min(100%, 720px);
+  margin-inline: auto;
+}
+
+.story-specs h2 {
+  margin-bottom: 20px;
+  font-size: calc(var(--h2) * 0.7);
+  text-align: center;
+}
+
+.specs {
+  margin: 0;
+  font-size: 15px;
+}
+
+.specs div {
+  display: grid;
+  grid-template-columns: minmax(110px, 38%) minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.specs dt {
+  color: var(--muted);
+}
+
+.specs dd {
+  margin: 0;
+}
+
+.specs-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.accordion .specs {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 990px) {
+  .story-chapter:has(.story-photo) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .story-chapter[data-flip] .story-photo {
+    order: 2;
+  }
+}

@@ -1,15 +1,16 @@
 {
   "name": "tema-serena",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "O Serena, tema da Yampi para lojas de bem-estar.",
   "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "storefront-core-build . dist"
+    "build": "storefront-core-build . dist",
+    "test": "node --test"
   },
   "dependencies": {
-    "@yampi/store-components": "github:somosyampi/store-components#v0.5.0",
+    "@yampi/store-components": "github:somosyampi/store-components#v0.5.1",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
