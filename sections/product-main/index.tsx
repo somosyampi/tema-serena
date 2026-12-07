@@ -11,16 +11,11 @@ import { Video } from '@yampi/store-components/video'
 import { Icon } from '../../src/icons'
 import type { Props, Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
+import { chapters } from '../../src/story'
 
 export const PHOTO_SIZES = '(min-width: 990px) 44vw, 92vw'
 export const THUMB = { width: 72, height: 90 }
 export const KIT_LABELS = { add: 'Adicionar kit à sacola' }
-
-function chapters(html: string, count: number) {
-  const parts = html.split(/(?<=<\/p>)/i).filter((part) => part.trim())
-  const size = Math.max(1, Math.min(parts.length, count))
-  return Array.from({ length: size }, (_, index) => parts.slice(Math.floor((index * parts.length) / size), Math.floor(((index + 1) * parts.length) / size)).join(''))
-}
 
 const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
 
