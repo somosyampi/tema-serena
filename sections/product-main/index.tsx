@@ -5,14 +5,22 @@ import { plain } from '@yampi/store-components/lib/format'
 import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
+import { Specs } from '@yampi/store-components/specs'
 import { SpendTiers } from '@yampi/store-components/spend-tiers'
 import { Video } from '@yampi/store-components/video'
 import { Icon } from '../../src/icons'
 import type { Props, Settings } from '../../src/shared'
+import Image from '../../src/shims/image'
 
 export const PHOTO_SIZES = '(min-width: 990px) 44vw, 92vw'
 export const THUMB = { width: 72, height: 90 }
 export const KIT_LABELS = { add: 'Adicionar kit à sacola' }
+
+function chapters(html: string, count: number) {
+  const parts = html.split(/(?<=<\/p>)/i).filter((part) => part.trim())
+  const size = Math.max(1, Math.min(parts.length, count))
+  return Array.from({ length: size }, (_, index) => parts.slice(Math.floor((index * parts.length) / size), Math.floor(((index + 1) * parts.length) / size)).join(''))
+}
 
 const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
 
@@ -21,9 +29,12 @@ export default function ProductMain({ settings, store, model }: Props) {
   const { product, siteUrl } = model
   const highlights = (settings.highlights as Settings[]).filter((item) => item.text)
   const tabs = model.settings.product_info === 'tabs'
+  const story = settings.info_layout !== 'standard'
+  const photos = product.images.slice(1)
+  const specifications = settings.show_specifications ? product.specifications : null
   const info = [
     product.description && { title: settings.description_title || 'Descrição', open: settings.description_open, body: <Prose html={product.description} /> },
-    settings.show_specifications && product.specifications && { title: settings.specifications_title || 'Detalhes', body: <Prose html={product.specifications} /> },
+    settings.show_specifications && product.specifications && { title: settings.specifications_title || 'Detalhes', body: <Specs html={product.specifications} /> },
     settings.show_shipping && {
       title: 'Entrega e trocas',
       body: (
@@ -40,6 +51,7 @@ export default function ProductMain({ settings, store, model }: Props) {
       ),
     },
   ].filter((item) => !!item)
+  const more = story ? info.slice((product.description ? 1 : 0) + (specifications ? 1 : 0)) : info
 
   return (
     <div className="s s-product" data-gallery={model.settings.gallery_style as string} data-tiers={settings.tiers_style} data-kits={settings.kits_style}>
@@ -101,9 +113,9 @@ export default function ProductMain({ settings, store, model }: Props) {
         {settings.show_spend && product.spend && <SpendTiers tiers={product.spend} labels={{ ...(settings.spend_title && { title: settings.spend_title }), note: settings.spend_note }} />}
         {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={settings.kits_title ? { ...KIT_LABELS, eyebrow: settings.kits_title } : KIT_LABELS} />)}
         {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
-        {info.length > 0 && (
+        {more.length > 0 && (
           <div className="product-more" data-info={tabs ? 'tabs' : undefined}>
-            {info.map((item, index) => (
+            {more.map((item, index) => (
               <details key={index} className="accordion" name={tabs ? 'info' : undefined} open={tabs ? index === 0 : item.open}>
                 <summary>
                   <h2>{item.title}</h2>
@@ -114,6 +126,28 @@ export default function ProductMain({ settings, store, model }: Props) {
           </div>
         )}
       </ProductView>
+
+      {story && (product.description || specifications) && (
+        <section className="product-story" aria-label={settings.description_title || 'Descrição'}>
+          {product.description &&
+            chapters(product.description, photos.length).map((html, index) => (
+              <div key={index} className="story-chapter" data-flip={index % 2 === 1 || undefined}>
+                {photos[index] && (
+                  <div className="story-photo">
+                    <Image src={photos[index].url} alt="" fill sizes={PHOTO_SIZES} />
+                  </div>
+                )}
+                <Prose html={html} />
+              </div>
+            ))}
+          {specifications && (
+            <div className="story-specs">
+              <h2>{settings.specifications_title || 'Detalhes'}</h2>
+              <Specs html={specifications} />
+            </div>
+          )}
+        </section>
+      )}
     </div>
   )
 }

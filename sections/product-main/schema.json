@@ -409,6 +409,25 @@
       "group": "Conteúdo"
     },
     {
+      "id": "info_layout",
+      "type": "select",
+      "label": "Descrição e detalhes",
+      "group": "Conteúdo",
+      "default": "story",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "story",
+          "label": "Em história"
+        },
+        {
+          "value": "standard",
+          "label": "Acordeão ou abas"
+        }
+      ],
+      "help": "Em história: a descrição abaixo do produto, em blocos que alternam texto e as fotos do produto, com os detalhes no fim. Acordeão ou abas: como na configuração do tema."
+    },
+    {
       "id": "description_open",
       "type": "boolean",
       "label": "Descrição aberta",
