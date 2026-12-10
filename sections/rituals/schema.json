@@ -1,6 +1,6 @@
 {
   "name": "Rituais",
-  "icon": "list-numbered",
+  "icon": "list-numeric",
   "pages": [
     "home",
     "product",

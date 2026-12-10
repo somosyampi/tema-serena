@@ -1,6 +1,6 @@
 {
   "name": "Manifesto",
-  "icon": "quote",
+  "icon": "text-box",
   "pages": [
     "home",
     "product",
