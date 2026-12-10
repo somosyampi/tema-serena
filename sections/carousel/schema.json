@@ -1,6 +1,6 @@
 {
   "name": "Carrossel de imagens",
-  "icon": "images",
+  "icon": "banner",
   "pages": [
     "home",
     "product",
