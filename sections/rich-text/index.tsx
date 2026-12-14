@@ -1,4 +1,4 @@
-import { RichText } from '@yampi/store-components/rich-text'
+import { RichText } from '@useyampi/store-components/rich-text'
 import { Action, Section, Title, type Props } from '../../src/shared'
 
 export default function RichTextSection({ settings, store }: Props) {
