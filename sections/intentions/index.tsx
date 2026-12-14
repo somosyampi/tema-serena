@@ -1,5 +1,5 @@
-import { toRoute } from '@yampi/store-components/lib/routes'
-import type { CategoryValue, ImageValue } from '@yampi/storefront-core/model'
+import { toRoute } from '@useyampi/store-components/lib/routes'
+import type { CategoryValue, ImageValue } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { Icon } from '../../src/icons'
 import { Head, Section, type Props, type Settings } from '../../src/shared'
